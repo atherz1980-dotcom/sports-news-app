@@ -230,7 +230,7 @@ class SettingsView extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 22),
-              const _SectionTitle(label: 'التنبيهات والتخزين'),
+              const _SectionTitle(label: 'إشعارات Firebase والتخزين'),
               const SizedBox(height: 8),
               _SettingsCard(
                 children: [
@@ -241,19 +241,63 @@ class SettingsView extends StatelessWidget {
                     ),
                     secondary: Icon(
                       Icons.notifications_active_outlined,
-                      color: theme.sportsAccent,
+                      color: theme.breakingAccent,
                     ),
                     title: Text(
-                      'تنبيهات الأخبار العاجلة',
+                      'إشعارات الأخبار العاجلة',
                       style: theme.textTheme.titleSmall,
                     ),
                     subtitle: Text(
-                      'جاهز للربط مع Firebase Cloud Messaging مستقبلاً',
+                      'Topic: ${AppConstants.topicBreakingNews}',
                       style: theme.textTheme.bodySmall,
                     ),
                     value: settings.breakingAlertsEnabled,
                     activeTrackColor: theme.sportsAccent,
                     onChanged: settingsController.setBreakingAlertsEnabled,
+                  ),
+                  Divider(color: theme.subtleBorder),
+                  SwitchListTile.adaptive(
+                    contentPadding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 4,
+                    ),
+                    secondary: Icon(
+                      Icons.emoji_events_outlined,
+                      color: theme.sportsAccent,
+                    ),
+                    title: Text(
+                      'إشعارات الدوري السعودي',
+                      style: theme.textTheme.titleSmall,
+                    ),
+                    subtitle: Text(
+                      'Topic: ${AppConstants.topicSaudiLeague}',
+                      style: theme.textTheme.bodySmall,
+                    ),
+                    value: settings.saudiAlertsEnabled,
+                    activeTrackColor: theme.sportsAccent,
+                    onChanged: settingsController.setSaudiAlertsEnabled,
+                  ),
+                  Divider(color: theme.subtleBorder),
+                  SwitchListTile.adaptive(
+                    contentPadding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 4,
+                    ),
+                    secondary: Icon(
+                      Icons.sports_soccer_outlined,
+                      color: theme.sportsAccent,
+                    ),
+                    title: Text(
+                      'إشعارات الدوريات الأوروبية',
+                      style: theme.textTheme.titleSmall,
+                    ),
+                    subtitle: Text(
+                      'Topic: ${AppConstants.topicEuropeanLeagues}',
+                      style: theme.textTheme.bodySmall,
+                    ),
+                    value: settings.europeanAlertsEnabled,
+                    activeTrackColor: theme.sportsAccent,
+                    onChanged: settingsController.setEuropeanAlertsEnabled,
                   ),
                   Divider(color: theme.subtleBorder),
                   ListTile(
@@ -270,7 +314,7 @@ class SettingsView extends StatelessWidget {
                       style: theme.textTheme.titleSmall,
                     ),
                     subtitle: Text(
-                      'لا يؤثر على الأخبار المحفوظة في المفضلة',
+                      'يمسح كاش الأخبار والمباريات دون حذف المفضلة',
                       style: theme.textTheme.bodySmall,
                     ),
                     onTap: () async {

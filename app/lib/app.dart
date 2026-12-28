@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'core/constants/app_constants.dart';
 import 'core/theme/app_theme.dart';
 import 'ui/features/splash/splash_screen.dart';
+import 'ui/view_models/matches_controller.dart';
 import 'ui/view_models/news_controller.dart';
 import 'ui/view_models/settings_controller.dart';
 
@@ -12,10 +13,12 @@ class NabdSportApp extends StatelessWidget {
   const NabdSportApp({
     super.key,
     required this.newsController,
+    required this.matchesController,
     required this.settingsController,
   });
 
   final NewsController newsController;
+  final MatchesController matchesController;
   final SettingsController settingsController;
 
   @override
@@ -51,6 +54,7 @@ class NabdSportApp extends StatelessWidget {
           },
           home: SplashScreen(
             newsController: newsController,
+            matchesController: matchesController,
             settingsController: settingsController,
           ),
         );

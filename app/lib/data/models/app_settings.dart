@@ -8,6 +8,8 @@ class AppSettings {
     this.fontScale = AppConstants.fontScaleNormal,
     this.disabledSources = const <String>{},
     this.breakingAlertsEnabled = false,
+    this.saudiAlertsEnabled = false,
+    this.europeanAlertsEnabled = false,
     this.defaultCategory = AppConstants.categoryAll,
   });
 
@@ -15,6 +17,8 @@ class AppSettings {
   final double fontScale;
   final Set<String> disabledSources;
   final bool breakingAlertsEnabled;
+  final bool saudiAlertsEnabled;
+  final bool europeanAlertsEnabled;
   final String defaultCategory;
 
   bool get isDarkMode => themeMode == ThemeMode.dark;
@@ -27,6 +31,8 @@ class AppSettings {
     double? fontScale,
     Set<String>? disabledSources,
     bool? breakingAlertsEnabled,
+    bool? saudiAlertsEnabled,
+    bool? europeanAlertsEnabled,
     String? defaultCategory,
   }) {
     return AppSettings(
@@ -35,6 +41,9 @@ class AppSettings {
       disabledSources: disabledSources ?? this.disabledSources,
       breakingAlertsEnabled:
           breakingAlertsEnabled ?? this.breakingAlertsEnabled,
+      saudiAlertsEnabled: saudiAlertsEnabled ?? this.saudiAlertsEnabled,
+      europeanAlertsEnabled:
+          europeanAlertsEnabled ?? this.europeanAlertsEnabled,
       defaultCategory: defaultCategory ?? this.defaultCategory,
     );
   }

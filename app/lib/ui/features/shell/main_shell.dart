@@ -1,21 +1,25 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../view_models/matches_controller.dart';
 import '../../view_models/news_controller.dart';
 import '../../view_models/settings_controller.dart';
 import '../bookmarks/views/bookmarks_view.dart';
 import '../discover/views/discover_view.dart';
 import '../home/views/home_view.dart';
+import '../matches/views/matches_view.dart';
 import '../settings/views/settings_view.dart';
 
 class MainShell extends StatefulWidget {
   const MainShell({
     super.key,
     required this.newsController,
+    required this.matchesController,
     required this.settingsController,
   });
 
   final NewsController newsController;
+  final MatchesController matchesController;
   final SettingsController settingsController;
 
   @override
@@ -34,6 +38,7 @@ class _MainShellState extends State<MainShell> {
         newsController: widget.newsController,
         settingsController: widget.settingsController,
       ),
+      MatchesView(matchesController: widget.matchesController),
       DiscoverView(
         newsController: widget.newsController,
         settingsController: widget.settingsController,
@@ -66,6 +71,11 @@ class _MainShellState extends State<MainShell> {
               icon: Icon(Icons.home_outlined),
               selectedIcon: Icon(Icons.home_rounded),
               label: 'الرئيسية',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.sports_soccer_outlined),
+              selectedIcon: Icon(Icons.sports_soccer_rounded),
+              label: 'المباريات',
             ),
             NavigationDestination(
               icon: Icon(Icons.grid_view_outlined),

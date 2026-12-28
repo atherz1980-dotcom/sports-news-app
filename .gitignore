@@ -13,6 +13,8 @@ app/android/local.properties
 app/android/key.properties
 app/android/*.jks
 app/android/*.keystore
+app/android/app/google-services.json
+**/google-services.json
 
 # IDE / OS
 .DS_Store

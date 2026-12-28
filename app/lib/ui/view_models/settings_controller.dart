@@ -63,6 +63,20 @@ class SettingsController extends ChangeNotifier {
     await _repository.saveSettings(_settings);
   }
 
+  Future<void> setSaudiAlertsEnabled(bool enabled) async {
+    final applied = await _repository.setSaudiAlertsEnabled(enabled);
+    _settings = _settings.copyWith(saudiAlertsEnabled: applied);
+    notifyListeners();
+    await _repository.saveSettings(_settings);
+  }
+
+  Future<void> setEuropeanAlertsEnabled(bool enabled) async {
+    final applied = await _repository.setEuropeanAlertsEnabled(enabled);
+    _settings = _settings.copyWith(europeanAlertsEnabled: applied);
+    notifyListeners();
+    await _repository.saveSettings(_settings);
+  }
+
   Future<void> setDefaultCategory(String category) async {
     if (_settings.defaultCategory == category) return;
     _settings = _settings.copyWith(defaultCategory: category);

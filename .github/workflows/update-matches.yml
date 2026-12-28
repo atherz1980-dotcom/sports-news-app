@@ -1,0 +1,50 @@
+name: Update Daily Matches
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-publish-matches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch daily matches and scores
+        working-directory: scraper
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
+        run: node update-matches.js
+
+      - name: Commit and push updated matches.json
+        run: |
+          if git diff --quiet public/matches.json && git ls-files --others --exclude-standard public/matches.json | grep -q . ; then
+            CHANGED=1
+          elif ! git diff --quiet public/matches.json ; then
+            CHANGED=1
+          else
+            CHANGED=0
+          fi
+
+          if [ "$CHANGED" -eq 1 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/matches.json
+            git commit -m "chore(matches): update daily scores $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          else
+            echo "No match changes detected; skipping commit."
+          fi

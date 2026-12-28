@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/constants/app_constants.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../view_models/matches_controller.dart';
 import '../../view_models/news_controller.dart';
 import '../../view_models/settings_controller.dart';
 import '../shell/main_shell.dart';
@@ -12,10 +13,12 @@ class SplashScreen extends StatefulWidget {
   const SplashScreen({
     super.key,
     required this.newsController,
+    required this.matchesController,
     required this.settingsController,
   });
 
   final NewsController newsController;
+  final MatchesController matchesController;
   final SettingsController settingsController;
 
   @override
@@ -52,6 +55,7 @@ class _SplashScreenState extends State<SplashScreen>
           transitionDuration: const Duration(milliseconds: 350),
           pageBuilder: (_, _, _) => MainShell(
             newsController: widget.newsController,
+            matchesController: widget.matchesController,
             settingsController: widget.settingsController,
           ),
           transitionsBuilder: (_, animation, _, child) =>

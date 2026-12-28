@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/constants/app_constants.dart';
 import '../models/app_settings.dart';
+import '../models/match_item.dart';
 import '../models/news_article.dart';
 
 class LocalStorageService {
@@ -52,9 +53,51 @@ class LocalStorageService {
     return DateTime.tryParse(raw)?.toLocal();
   }
 
+  Future<void> saveCachedMatches(
+    List<MatchItem> matches, {
+    DateTime? updatedAt,
+  }) async {
+    final encoded = jsonEncode(matches.map((m) => m.toJson()).toList());
+    await _prefs.setString(AppConstants.cacheMatchesKey, encoded);
+    await _prefs.setString(
+      AppConstants.cacheMatchesUpdatedAtKey,
+      (updatedAt ?? DateTime.now()).toUtc().toIso8601String(),
+    );
+  }
+
+  List<MatchItem> loadCachedMatches() {
+    final raw = _prefs.getString(AppConstants.cacheMatchesKey);
+    if (raw == null || raw.isEmpty) return const [];
+
+    try {
+      final decoded = jsonDecode(raw);
+      if (decoded is! List<dynamic>) return const [];
+      return decoded
+          .whereType<Map<String, dynamic>>()
+          .map(MatchItem.fromJson)
+          .where(
+            (m) =>
+                m.id.isNotEmpty &&
+                m.homeTeam.isNotEmpty &&
+                m.awayTeam.isNotEmpty,
+          )
+          .toList();
+    } on FormatException {
+      return const [];
+    }
+  }
+
+  DateTime? loadMatchesUpdatedAt() {
+    final raw = _prefs.getString(AppConstants.cacheMatchesUpdatedAtKey);
+    if (raw == null || raw.isEmpty) return null;
+    return DateTime.tryParse(raw)?.toLocal();
+  }
+
   Future<void> clearArticleCache() async {
     await _prefs.remove(AppConstants.cacheArticlesKey);
     await _prefs.remove(AppConstants.cacheUpdatedAtKey);
+    await _prefs.remove(AppConstants.cacheMatchesKey);
+    await _prefs.remove(AppConstants.cacheMatchesUpdatedAtKey);
   }
 
   List<NewsArticle> loadBookmarks() {
@@ -91,6 +134,10 @@ class LocalStorageService {
 
     final breakingAlertsEnabled =
         _prefs.getBool(AppConstants.breakingAlertsEnabledKey) ?? false;
+    final saudiAlertsEnabled =
+        _prefs.getBool(AppConstants.saudiAlertsEnabledKey) ?? false;
+    final europeanAlertsEnabled =
+        _prefs.getBool(AppConstants.europeanAlertsEnabledKey) ?? false;
 
     final rawDefaultCategory =
         _prefs.getString(AppConstants.defaultCategoryKey);
@@ -104,6 +151,8 @@ class LocalStorageService {
       fontScale: fontScale,
       disabledSources: disabledList.toSet(),
       breakingAlertsEnabled: breakingAlertsEnabled,
+      saudiAlertsEnabled: saudiAlertsEnabled,
+      europeanAlertsEnabled: europeanAlertsEnabled,
       defaultCategory: defaultCategory,
     );
   }
@@ -121,6 +170,14 @@ class LocalStorageService {
     await _prefs.setBool(
       AppConstants.breakingAlertsEnabledKey,
       settings.breakingAlertsEnabled,
+    );
+    await _prefs.setBool(
+      AppConstants.saudiAlertsEnabledKey,
+      settings.saudiAlertsEnabled,
+    );
+    await _prefs.setBool(
+      AppConstants.europeanAlertsEnabledKey,
+      settings.europeanAlertsEnabled,
     );
     await _prefs.setString(
       AppConstants.defaultCategoryKey,

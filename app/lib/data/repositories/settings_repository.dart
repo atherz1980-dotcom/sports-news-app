@@ -1,3 +1,4 @@
+import '../../core/constants/app_constants.dart';
 import '../models/app_settings.dart';
 import '../services/local_storage_service.dart';
 import '../services/notification_service.dart';
@@ -17,16 +18,23 @@ class SettingsRepository {
     await _storageService.saveSettings(settings);
   }
 
-  Future<bool> setBreakingAlertsEnabled(bool enabled) async {
+  Future<bool> setTopicEnabled(String topic, bool enabled) async {
     if (enabled) {
       final granted = await _notificationService.requestPermission();
       if (!granted) return false;
-      await _notificationService
-          .subscribeToTopic(NotificationService.breakingNewsTopic);
+      await _notificationService.subscribeToTopic(topic);
     } else {
-      await _notificationService
-          .unsubscribeFromTopic(NotificationService.breakingNewsTopic);
+      await _notificationService.unsubscribeFromTopic(topic);
     }
     return enabled;
   }
+
+  Future<bool> setBreakingAlertsEnabled(bool enabled) =>
+      setTopicEnabled(AppConstants.topicBreakingNews, enabled);
+
+  Future<bool> setSaudiAlertsEnabled(bool enabled) =>
+      setTopicEnabled(AppConstants.topicSaudiLeague, enabled);
+
+  Future<bool> setEuropeanAlertsEnabled(bool enabled) =>
+      setTopicEnabled(AppConstants.topicEuropeanLeagues, enabled);
 }

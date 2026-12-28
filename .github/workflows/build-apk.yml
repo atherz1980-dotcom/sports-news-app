@@ -39,6 +39,20 @@ jobs:
           echo "name=${APP_VER}" >> "$GITHUB_OUTPUT"
           echo "tag=v${APP_VER}" >> "$GITHUB_OUTPUT"
 
+      - name: Decode Firebase google-services.json secret (if configured)
+        id: fcm
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            echo "$GOOGLE_SERVICES_JSON" | base64 --decode > app/android/app/google-services.json
+            echo "enable_fcm=true" >> "$GITHUB_OUTPUT"
+            echo "Firebase google-services.json decoded successfully; FCM enabled."
+          else
+            echo "enable_fcm=false" >> "$GITHUB_OUTPUT"
+            echo "GOOGLE_SERVICES_JSON secret not set; building safely without google-services.json."
+          fi
+
       - name: Install Flutter dependencies
         working-directory: app
         run: flutter pub get
@@ -47,13 +61,13 @@ jobs:
         working-directory: app
         run: flutter analyze
 
-      - name: Run Flutter unit tests
+      - name: Run Flutter unit and widget tests
         working-directory: app
         run: flutter test
 
       - name: Build release APK
         working-directory: app
-        run: flutter build apk --release
+        run: flutter build apk --release --dart-define=ENABLE_FCM=${{ steps.fcm.outputs.enable_fcm }}
 
       - name: Copy APK with clean release name
         run: cp app/build/app/outputs/flutter-apk/app-release.apk nabd-sport-release.apk
@@ -76,5 +90,5 @@ jobs:
           else
             gh release create "$RELEASE_TAG" nabd-sport-release.apk \
               --title "نبض الرياضة ${RELEASE_TAG}" \
-              --notes "الإصدار ${RELEASE_VER}: بحث فوري داخل الأخبار، بطاقات ذكية للأخبار بدون صور، شريط العاجل وآخر تحديث، حفظ التصنيف الافتراضي، مشاركة منسّقة، وتجهيز FCM عبر Feature Flag."
+              --notes "الإصدار ${RELEASE_VER}: تبويب المباريات والنتائج اليومية (معمارية مجانية مع caching)، تجميع حسب البطولة وفلاتر (الكل/اليوم/المباشرة/المنتهية)، وربط Firebase Cloud Messaging الكامل عبر مواضيع (breaking_news, saudi_league, european_leagues)."
           fi
