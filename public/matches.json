@@ -13,19 +13,6 @@
     "date": "2026-12-28"
   },
   {
-    "id": "tsdb-2514070",
-    "league": "Portuguese Primeira Liga",
-    "homeTeam": "Porto",
-    "awayTeam": "Nacional de Madeira",
-    "homeScore": null,
-    "awayScore": null,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png",
-    "status": "upcoming",
-    "kickoffTime": "2026-12-28T20:45:00.000Z",
-    "date": "2026-12-28"
-  },
-  {
     "id": "espn-eng.1-401879190",
     "league": "الدوري الإنجليزي الممتاز",
     "homeTeam": "Hull City",
@@ -284,6 +271,19 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-02T20:00:00.000Z",
     "date": "2027-01-02"
+  },
+  {
+    "id": "tsdb-2514070",
+    "league": "Portuguese Primeira Liga",
+    "homeTeam": "Porto",
+    "awayTeam": "Nacional de Madeira",
+    "homeScore": 2,
+    "awayScore": 1,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-28T20:45:00.000Z",
+    "date": "2026-12-28"
   },
   {
     "id": "tsdb-2514071",
