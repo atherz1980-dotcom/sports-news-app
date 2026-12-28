@@ -1,0 +1,95 @@
+[
+  {
+    "id": "alarabiya-sport",
+    "name": "العربية رياضة",
+    "url": "https://news.google.com/rss/search?q=site:alarabiya.net/sport&hl=ar&gl=SA&ceid=SA:ar",
+    "category": "دوري سعودي",
+    "language": "ar",
+    "maxItems": 10,
+    "stripSourceSuffix": true,
+    "enabled": true
+  },
+  {
+    "id": "aljazeera-sport",
+    "name": "الجزيرة رياضة",
+    "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+    "category": "رياضات أخرى",
+    "language": "ar",
+    "maxItems": 14,
+    "enabled": true
+  },
+  {
+    "id": "filgoal",
+    "name": "في الجول",
+    "url": "https://news.google.com/rss/search?q=site:filgoal.com&hl=ar&gl=EG&ceid=EG:ar",
+    "category": "كرة قدم",
+    "language": "ar",
+    "maxItems": 10,
+    "stripSourceSuffix": true,
+    "enabled": true
+  },
+  {
+    "id": "yallakora",
+    "name": "يلاكورة",
+    "url": "https://news.google.com/rss/search?q=site:yallakora.com&hl=ar&gl=EG&ceid=EG:ar",
+    "category": "كرة قدم",
+    "language": "ar",
+    "maxItems": 10,
+    "stripSourceSuffix": true,
+    "enabled": true
+  },
+  {
+    "id": "aawsat-sport",
+    "name": "الشرق الأوسط رياضة",
+    "url": "https://aawsat.com/feed/sport",
+    "category": "دوري سعودي",
+    "language": "ar",
+    "maxItems": 12,
+    "enabled": true
+  },
+  {
+    "id": "france24-sport",
+    "name": "فرانس 24 رياضة",
+    "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/rss",
+    "category": "دوريات أوروبية",
+    "language": "ar",
+    "maxItems": 12,
+    "enabled": true
+  },
+  {
+    "id": "arabic-cnn-sport",
+    "name": "CNN بالعربية رياضة",
+    "url": "https://arabic.cnn.com/api/v1/rss/sport/rss.xml",
+    "category": "دوريات أوروبية",
+    "language": "ar",
+    "maxItems": 12,
+    "enabled": true
+  },
+  {
+    "id": "dw-sport",
+    "name": "DW رياضة",
+    "url": "https://rss.dw.com/xml/rss-ar-sports",
+    "category": "رياضات أخرى",
+    "language": "ar",
+    "maxItems": 8,
+    "enabled": true
+  },
+  {
+    "id": "sky-sports-football",
+    "name": "Sky Sports",
+    "url": "https://www.skysports.com/rss/12040",
+    "category": "دوريات أوروبية",
+    "language": "en",
+    "maxItems": 8,
+    "enabled": true
+  },
+  {
+    "id": "bbc-sport-football",
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "دوريات أوروبية",
+    "language": "en",
+    "maxItems": 8,
+    "enabled": true
+  }
+]

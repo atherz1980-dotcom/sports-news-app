@@ -1,0 +1,17 @@
+{
+  "name": "nabd-sport-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-cost Node.js RSS aggregator for Arabic and international sports news",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "scrape": "node index.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

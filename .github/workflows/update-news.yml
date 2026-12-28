@@ -1,0 +1,53 @@
+name: Update Sports News Feed
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: scraper/package-lock.json
+
+      - name: Install scraper dependencies
+        working-directory: scraper
+        run: npm ci
+
+      - name: Fetch and aggregate sports RSS feeds
+        working-directory: scraper
+        run: node index.js
+
+      - name: Commit and push updated news.json
+        run: |
+          if git diff --quiet public/news.json && git ls-files --others --exclude-standard public/news.json | grep -q . ; then
+            NEW_FILE=1
+          elif ! git diff --quiet public/news.json ; then
+            NEW_FILE=1
+          else
+            NEW_FILE=0
+          fi
+
+          if [ "$NEW_FILE" -eq 1 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/news.json
+            git commit -m "chore(news): update sports feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          else
+            echo "No news changes detected; skipping commit."
+          fi
