@@ -1,5 +1,55 @@
 [
   {
+    "id": "777e395e9a8f6e4a",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "articleUrl": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o",
+    "sourceName": "BBC Sport",
+    "category": "دوريات أوروبية",
+    "publishedAt": "2026-12-28T06:38:24.000Z"
+  },
+  {
+    "id": "c0252cc26e5ed23d",
+    "title": "'Totally obsessed' Fabregas tipped for top as coach",
+    "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+    "articleUrl": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo",
+    "sourceName": "BBC Sport",
+    "category": "دوريات أوروبية",
+    "publishedAt": "2026-12-28T06:16:24.000Z"
+  },
+  {
+    "id": "1ed839f1ca1dfac6",
+    "title": "عاجل| مواجهات بين فلسطينيين ومستوطنين تحميهم قوات الاحتلال شرق رام الله",
+    "summary": "التفاصيل بعد قليل..",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/news/2026/12/28/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d8%a8%d9%8a%d9%86-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d9%88%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%8a%d9%86?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2026-12-28T03:18:43.000Z"
+  },
+  {
+    "id": "a29bed586e301182",
+    "title": "مواعيد في 2027 ستؤثر في الاقتصاد العالمي",
+    "summary": "يقترب عام 2027 وسط آمال أن يكون أفضل حالا من العام الجاري، الذي أوشك على نهايته، وترقب لفعاليات اقتصادية مهمة ستؤثر على مختلف قطاعات الاقتصاد العالمي.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/ebusiness/2026/12/28/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-2027-%d8%b3%d8%aa%d8%a4%d8%ab%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2026-12-28T03:00:00.000Z"
+  },
+  {
+    "id": "a78d59d8533f4f28",
+    "title": "فيفا ينصف الحارس العراقي نور صبري بعد 8 سنوات من الاعتزال",
+    "summary": "بعد ثمان سنوات من اعتزاله دوليا، يجد الحارس العراقي السابق نور صبري مكانة أخيرا، لينضم إلى قائمة تضم 11 لاعبا عراقيا، في مسيرة دولية شهدت مفارقة لافتة في مباراتي البداية والنهاية.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/sport/2026/12/28/%d8%a7%d9%84%d8%ad%d8%a7%d8%b1%d8%b3-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%86%d9%88%d8%b1-%d8%b5%d8%a8%d8%b1%d9%8a-%d9%81%d9%8a%d9%81%d8%a7?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2026-12-28T02:56:20.000Z"
+  },
+  {
     "id": "9d99ab7b32746817",
     "title": "6 أطباق تقليدية تحكي حكاية عيد الميلاد حول العالم",
     "summary": "خلف كل طبق تقليدي على مائدة العيد حكاية تتجاوز مذاقه، ووصفة تتناقلها الأجيال، وطقوس تعكس الموروث الثقافي والديني للمجتمعات. وبين المكونات وطرق الإعداد والتقديم، تحتفظ أطباق عيد الميلاد بذاكرة الشعوب.",
@@ -11,8 +61,8 @@
   },
   {
     "id": "292ba037f405d7e0",
-    "title": "الشيخة حسينة تقترب من حدود بنغلاديش رغم حكم الإعدام",
-    "summary": "تتجه رئيسة وزراء بنغلاديش المعزولة الشيخة حسينة، الاثنين، نحو حدود بنغلاديش مع الهند في محاولة للعودة إلى بلادها بعد أكثر من عامين في المنفى، وذلك رغم حكم بإعدامها في أعقاب مظاهرات أطاحت بها.",
+    "title": "وصول الشيخة حسينة إلى الحدود الهندية استعدادا لدخول بنغلاديش",
+    "summary": "وصلت رئيسة وزراء بنغلاديش المعزولة الشيخة حسينة، الاثنين، إلى الحدود الهندية مع بنغلاديش في محاولة للعودة إلى بلادها بعد أكثر من عامين في المنفى، وذلك رغم حكم بإعدامها في أعقاب مظاهرات أطاحت بها.",
     "imageUrl": "",
     "articleUrl": "https://www.aljazeera.net/news/2026/12/28/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a9-%d8%ad%d8%b3%d9%8a%d9%86%d8%a9-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%ad%d8%af%d9%88%d8%af-%d8%a8%d9%86%d8%ba%d9%84%d8%a7%d8%af%d9%8a%d8%b4?traffic_source=rss",
     "sourceName": "الجزيرة رياضة",
@@ -88,6 +138,16 @@
     "sourceName": "الجزيرة رياضة",
     "category": "رياضات أخرى",
     "publishedAt": "2026-12-28T00:39:25.000Z"
+  },
+  {
+    "id": "1c7dbd04a5109ea3",
+    "title": "Football Daily",
+    "summary": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
+    "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg",
+    "articleUrl": "https://www.bbc.co.uk/sounds/play/p0pwc3dz",
+    "sourceName": "BBC Sport",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-28T00:34:00.000Z"
   },
   {
     "id": "88516702f13fcde7",
@@ -300,44 +360,14 @@
     "publishedAt": "2026-12-27T22:00:00.000Z"
   },
   {
-    "id": "8a07478a3d111c82",
-    "title": "Arsenal goal was handball - Frank",
-    "summary": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park.",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61df/live/972021c0-023e-11f2-857b-116d6e26972c.jpg",
-    "articleUrl": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
-    "sourceName": "BBC Sport",
-    "category": "دوريات أوروبية",
-    "publishedAt": "2026-12-27T21:50:12.000Z"
-  },
-  {
-    "id": "7206bc1ff88525c6",
-    "title": "Arteta unhappy with 'messy' Arsenal performance",
-    "summary": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park.",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1dce/live/0a481230-023e-11f2-b462-6bbda1ac84cb.jpg",
-    "articleUrl": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
-    "sourceName": "BBC Sport",
-    "category": "دوريات أوروبية",
-    "publishedAt": "2026-12-27T21:50:09.000Z"
-  },
-  {
-    "id": "bfb8c806960bfb60",
-    "title": "مليارات في مهب الريح.. الدعم العسكري الأمريكي لإسرائيل على المحك",
-    "summary": "تواجه المساعدات العسكرية الأمريكية لإسرائيل مستقبلا غامضا مع تصاعد الانتقادات في واشنطن، وسط مطالب بإنهاء الحرب على غزة وتحسين الأوضاع الإنسانية، واتجاه متزايد لتقليص الاعتماد على الدعم الأمريكي.",
+    "id": "a99b1944dea33f75",
+    "title": "بعد الخسارة أمام بيراميدز.. الزمالك يحدد موعد العودة للتدريبات استعدادًا لكأس مصر",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
     "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/politics/2026/12/28/%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d9%87%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-27T21:39:36.000Z"
-  },
-  {
-    "id": "c283904c7d331688",
-    "title": "إصابات بين قوى الأمن في احتجاجات لأنصار حزب الله وقطع طرق ببيروت والبقاع",
-    "summary": "إصابة 8 عناصر أمن لبنانيين بقنبلة خلال احتجاجات أنصار حزب الله، وسط قطع للطرق ومواجهات مع القوى الأمنية.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/news/2026/12/28/%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-8-%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d8%a3%d9%85%d9%86-%d9%81%d9%8a-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%85%d8%b9-%d9%85%d8%ad%d8%aa%d8%ac%d9%8a%d9%86?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-27T21:39:32.000Z"
+    "articleUrl": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxQSDVSX1h1Z05uTExtbUkxQkI1UkYwbXRfMUloYTV6dTd6UF82OGRFc1Q0UGFWTVlYYkJISnp0dVpkbEZlcEN0d244RWFGTGZvNkxpbnpEZW1FM1ZTS0NmemRGRFVSRjZDTWhLbXBqUUNQYWlfTXBBemhWNzRRNldhanJGMjJDUDZkb1RVd05iSkFLQjJjUl9QQkhhTGhjQlV2NlkzdUdxOHo0X2piNHpSek1xeEhTeUw2enhneDFGUkhGZG1PMWJrSm9Ndnl4aGxKN01OLW9IRDdsV1RCVlI5X2p1aGN5RDNHTTc5aUhod1NwblpGQlJXUloxVnFCR3RoM1hOeGJmMkNLLW1NVUdSSEd0aWw3ZkVtSzlPODZFSFVmYkFheVVTcWdwQ2xSS3gyYXlnVjZZVFFRSDE5SG1NVWExNFpQMEdTOS04c2xtSGdab0hpdGxBbWdTeGtVZ1NXRUQ0UVZFZFptb0ptQW1RZVJadThDMm8tcjZaZzYzYjJseEdZb0s4b3M1bWFLNjN4Wnp0c196QzU2bTVVUlJDcTlOYmg0cVNPMzViZ3liSkYxVWxGYXdlZENNOF8xekkyMVRuVDVhcHBZMGc0SXN4NkR6b0ZmbTQwZ3RydkxZb19xVXlvZmRGdGVvalpOZ01RaUlDRVd2UDNkLXVBbnhYbDNHU0t2c0w1Y3FmdW5neE5XbGFXOEF0M3k2czdGdXpwVDVvTmpfUWZwTHlpTVE3alRoM3U1RlloSE9ScVM0bENkYTBoTHkxZDFzX0dVQ0lpbWpwS2p3WDJhWV9TR2FJNXRtVFJGeDZNU3l6YU5WZmY5anExZmhTWTlEM08tU0NHUzR3N3hOLUJqOG_SAZAFQVVfeXFMUDFUV1Y4ZDZjSHY4THFhZ1E0LWdrZ0VxVUd3cmd3NHk1MkJ0Q25CbV93aV9mNVFuSW9ZLWU4bGQ2YzJhS243czBPaVVYdk1jVUlJOTNBNWhGck01enhWeHhpS2dPXzFHM2ZDTmx3blljaURjZEg4c1ZNQ21fR09rX05NUmlNRkpfV0piV3ZFaVJ5ZmFjTnN3TU1QWGx5XzNvT2xHQnNOQk5mbUJ1bnFrdXhQVXhFYXI4MF8ya3FwR280RGRuMkxmVEdtVm03MWlJUnlVZDJ5NjdXRm51YmhNQVV5VTMxYkFfTjA5MjhCX1RKTUlDNElNeWI3ekdtcjFJZFVoeWVFU1BYSjRfRmFFV3kwbGhGVElXX3kxeEROUTZPdGdubjBQZk1SVEFYVHA3d3R0THlRRnBJc3VJNk9vUTdTRFdhTEtITlUzelBBNTBmdW9nTHprZkoyVk5CekpNbnN2V0l3d1k1SmJWS3VkNWhHZnVfc3lFZmQ5LV95dlh3eE1GNFBBZU16U3Q1LU9sb2lCVGo5bkxRUmM5dHZaTEpobzNWellmSXBMUFNSeDQzNmdBck8yWmdFcGx0a0hDR2ZueXFTa3FHbTNZYVcyZWM1cVI2UFAzZUJ1a2dyMVNwckRINFVXSVFtY044ZzI1aHI3SDVEenp0THZqWU1GekVTQWdyWC1DenduUGo3cGtNT2k0b3ljTGtNZVRqa2k3RTJCUHZSOTdDdk1OTWROOFRCbU52VWMxZ3NRVnRlRVpCcWtUdW5RTUcyZl9wVkd4cThZVXpyVENUb2daUGYwUV90QXRud3RaWTdIaUNmRkswWjg5OW5fTDE0TkJLMXFlTVN4M2xIZDdTXzBmcml1SmM",
+    "sourceName": "يلاكورة",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-27T21:39:00.000Z"
   },
   {
     "id": "edbc8404c3749a85",
@@ -348,26 +378,6 @@
     "sourceName": "يلاكورة",
     "category": "كرة قدم",
     "publishedAt": "2026-12-27T21:36:00.000Z"
-  },
-  {
-    "id": "4c3f76ab74c73f25",
-    "title": "إنقاذ فيل من الغرق بسريلانكا ووزارة الدفاع توضح الملابسات",
-    "summary": "بعد رصده يصارع من أجل البقاء على قيد الحياة، أرسلت السلطات السريلانكية غواصين لإنقاذ فيل من الغرق قبالة السواحل في عملية قاربت الساعة.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/misc/2026/12/28/%d8%a5%d9%86%d9%82%d8%a7%d8%b0-%d9%81%d9%8a%d9%84-%d9%85%d9%86-%d8%a7%d9%84%d8%ba%d8%b1%d9%82-%d9%88%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%aa%d9%88%d8%b6%d8%ad?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-27T21:32:43.000Z"
-  },
-  {
-    "id": "7ac253445360953b",
-    "title": "Disasi header earns Palace deserved draw against Arsenal",
-    "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-    "articleUrl": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-    "sourceName": "BBC Sport",
-    "category": "دوريات أوروبية",
-    "publishedAt": "2026-12-27T21:32:28.000Z"
   },
   {
     "id": "45730bfdb75ba0ce",
@@ -460,16 +470,6 @@
     "publishedAt": "2026-12-27T21:07:00.000Z"
   },
   {
-    "id": "89d467334ef2cb1d",
-    "title": "بعد الفوز على الزمالك.. أول قرار من موكوينا تجاه لاعبي بيراميدز",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMikARBVV95cUxQeDZnZDkzcERVejRhTmVRcnRFSlRUSUxTOUIteGdMLWdVdkZ6U0JOaXlzTW9VamlVTS1sM3JvWDREdHB4SWtsaHhDWXV0Sl9DT3NlSnVWYVhyUnJaTDhGdkRkU1lMNGFleEg5Nkp6Z2t0Ym1tYnJHbElGMDdlQUVaWUFpUnlwclNKU0U0ZVNKbXBzZVV1RzdPenlLbFRhSFlyX2Zwb0JubU1BdGwxTVo4ZVVkUFlWNHdFdW5hTTV1cWk5OW5NTzhTdjhDNVlHRk5abXBWT2QxT0xpRE5ON0dBUFp1UkcyZWJ0Rm9qakIxVFNEOFNDLWtBdktjbzF4RWkxNnhzcV9CcFlkR3EyVkF3OU1wSXZZZjBSbnIwT2Jta2ZZMU90UFdxalpQbk9xMVNSVEtXWlA1blJQYjZXeEY3TC03ZzBvM2NMS0VnazRKMGJFOFVOZjM2ZV9ab3p4RU5NYmV3OS1tdXFkam1tSHdhQ2NPaVNwUnRnd1FzSUloLV91OFpOUV95bHNXZ2dKVUZrZUJvRjdMYk9pWGhPX21qNzhtaFd0anNER3lMdG5FUmxIQmJORVVYeEFDNlhiUGo2Y29CLWltMHF1VDlQUUVoMGI3U3NWWUJ6REdDN0lzQlRTNjZWNm9adXlWdll4blBjY2NZQWN3N0RXUWw1bG1rN2J4NVVRdGpDdFc1OXVIcDLSAZYEQVVfeXFMUEJRaE1nTHhyMTI5UjZ2Y3otd2c1LWJnWHZzaWt1QXdxaVFUcTlCd2QxN1FmT19mTG16S21yNG1DNFZPbFl1c2hWTmVjZTJCT2pVa29rWUtoMWxtNTZwcWRsd29YaUFmLU5rcXRVa3RTM3hQQVYwVDRSNUpnenRRYnRuRGdHX1kzOFhPQ0FPQkdGT01oTDRmLVB3RExrbFVoS2lMTlpsb3FDcU1KOUtiR2pEUjQ1LVVEWV9zZFl0Z0hhMzdFVVVNZmpYT2FvTkF6RG1COXctZFJWcmd4bWRSYjJOOTZrZV9uUFkxUHVaNGp2UFpkbUV1WjByZDdDSHlLME4xai1remVjODRJczVZNFQxMHFKbU1iM3RVNHhXeXcxeTVTQjdIVk91d3BiZ2pDMTZBSkZ5NERGNWdENFRZNHcycnNvQ1Z6UUJQNDU4TVNKemF3bVlyR09JWEpBWkd3b1BKeDdlNVdaWXd6QnB3dEEySmFnWnZmWkRDZ3pPS3puN1VlOVEyOHdLX1VhTG9HSWV0aHV0V2VsVFEtMHNIQWF0YzB4R3ZfY3B6YlJucnNIWnlydHpLUWNjeHhRQmpKSDNaY1lhZVYzQmhGWWFQdkdqaFBKQUozd0h1YjRSY1ItMkJtOFMwYlUwREF2U0FlV3RYSDUyb042MUtEbkhUNzF1TXZpRWVnbXNzVDM0bmZHNGd4QTd3",
-    "sourceName": "يلاكورة",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-27T21:03:00.000Z"
-  },
-  {
     "id": "f1fd64f80df96f89",
     "title": "كريستال بالاس يحبط أرسنال بتعادل متأخر",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع العربية رياضة.",
@@ -478,6 +478,16 @@
     "sourceName": "العربية رياضة",
     "category": "دوريات أوروبية",
     "publishedAt": "2026-12-27T20:50:00.000Z"
+  },
+  {
+    "id": "5d4df37a8b885d2e",
+    "title": "موكوينا: سعيد بتغيير سيناريو مواجهات بيراميدز والزمالك.. وما زلنا بعيدين عن حسم الدوري",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
+    "imageUrl": "",
+    "articleUrl": "https://news.google.com/rss/articles/CBMimgVBVV95cUxNeWc4WVk2R01mNjJ5SWRmdjJNRmlQY0c2SDRndlVGS0lzWmtYMFRja1F5YVBneUJWQ2lFWGhDeGh1QXQ3dEVYLXNkN2lQTFNTNng1YVEwdFlwc182N3Rwa1h6LUVTV3RtMXFzMllsbkF6cTEtN19UWmh2NXBPQU1OSEFJUG54S3luUnlUWUNGR08zQVJPMEUtOWtPVW1vZEl3MFNXeksxNjhDcEZtNFF3WnprQ3k3VWdfajJDeDBnMWo0b3B0YmU3amxieV8xSXJCY0FBYTV3emdNMzZONzZpTFVZTEdCMmlYQzAtc0pSR3hsTi1mOXdCaWh3RjFzMFNSdWhDN0ZUR2ltckpNRjZwTHNkTlFtMW90cFFjQ0lKSUwwZzN5aHp2NVgxeVp0NTlkSTRPRmpFT2JJN1hPcXk0aFRqSTlRTFNBYjlOcF9tRnFQd254ZnYxbFRrbnd1VlBmdl9pSEJKMm9CR1pnZjhkUFJPa3ZMOHhfNHlrQ04xbHpmaW1paExPZEN3M1o0eHZmd18yU0V3cjIwckFxWE1vaVR1Yzc1ellXb2tLVXd0czFKN05NdVV4WkNIcFNacUdDbENseE00Z2lWT0hTMHdfRGNidUxibWJtTHAweTc0QlJzUHUxMHhINlF4M3haSUN3d19CamNMb21kcmZKOU5EZUZidXVpLUp1Q0dObTVvbnBVbTVQT2lDamJld1BjYV9fWDRIUVB5Q2RhRi0ycG1PQWJaSVdYeVQ0REpWOTl4RncxNTFiQlRsSXc0VExyLWlHUnp1amNIeGJ5a0puYjBfYVZhdEVCMnFCUWpESlJoNXY0aEVKcGxUTnA5UTMyVndGR0tRYUdMaGh3eXl3dEhudlM1NlVwS2VwQUHSAZ8FQVVfeXFMTnI2R0wxeUdsR2FQOG1TZlVxVmEwbjgwYnF6SVIwYlBCMUV4LWdkUFIzMUxZY2ZUcWFWX09HOEgzeTJ3YkZLamhyOUpYYXpxYjJOZGdZeGJKS0tpaDZ4eVU0dmFmUDJpMi01cEZjQ1NKMnpEcUxBRzlqYmtyMnNmdnVpcU94c0lPcGZyMk5HNnBmbzRNVU9ybGNfRUFBS3kxaHg5RkJnX1Exc01HaC0yNlFrLV9vdjQxME8tZV9zbFBOOHNhLWFoMEo0bUUtUmtnQk44WHNKa2JqbTBtb051VVJUVnVBOHhHTUtoLVBIR3E0UTdmUElBSFBtXy1Xc21CU2tSYU45VXliWHVacXQxODQtVFhwX1ZMbEZJcU9Da3AzV1pfZXFMeEN4TGNwSmF1bm1EYzFzckxKdGhkN3Z3QnVGUHI4ZnhrR3hJTmh3UlNTcURzd05FbDByNERTYUl3OC0tSGdQd1E0cnZfWnRic05qaGxIUEk4ajhhYlJGR3dpSWlRaGYxaTU1TmQ5TWkxak5DNXZpc2J1X2tfWUIwd3ZRTk14S0dLTjFGU25pV3ZjUURHUHVZNXdZX0pZMm1sOThyenZicjZCc3EyUWNmVndnNE5rb3pjcDFBeW5oQnlwa0M3eG4wMzJreXY5NW5oNUx1aGdKaS1ybkw5MHlvSEdKUHJZZldCR1JYbk80VHpxUlppa1BlLUJILTJPWDFiNmVQeERqbFNyTkpUa0hUSTlzSUFoMzJEaXBKXzF2alhVbE1MNHFNTndSVy13YUNFT3JRT0dycmZFNjFIRVZ6ejI5R1NIZG1RYTY0OFAzLXgwbGhaZ09EMFhtdkROcVZDdmdZdVJrbkJxbFpZT25tOGpuNXdsMnF5YlZfMl9kOEE",
+    "sourceName": "في الجول",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-27T20:46:00.000Z"
   },
   {
     "id": "7b866348f9aea804",
@@ -540,24 +550,14 @@
     "publishedAt": "2026-12-27T19:03:36.000Z"
   },
   {
-    "id": "017ecfc506224408",
-    "title": "الشناوي يتألق ويمنع ركلة الجزاء العاشرة.. والدباغ يهدر لأول مرة",
+    "id": "03d7cc39f13386a2",
+    "title": "فيديوهات - هدف بيراميدز الأول في الزمالك - ناصر ماهر (الدوري المصري)",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
     "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DTl9jZzhyWHJNcnVjTXF6RTJUbHB1bHQxdGMzZnhkRlFRaC1hN2NIV3RwUHM2TlJzUXJxSGVkSEUtX0lPQ043ZzhVZmtHNDJC0gGDBEFVX3lxTE1HWlNJRW5PVkJRQU5Kb1RoNFdrcU5pU0RrbS1IY1I5Sld6SF9UQ25WdVFlMnJMYVk5VVlJTVJDaDZMb0VPLUtWdXg3ZzBZRXlFX04wV05GdHVFaTlSaHQ2OU12WGlTVDhSbWhZVkRRQVItOHBRNlBPTnRZSGJrVWtDdk0wcFNFN2l2cEY5THVpWHJ3R2tYNlFpczJYaVBnc3BFLUUwdGZ1N1dYOXh3aEJBQTZGOWFNU2xmYzFoek9TRGVBN05DbFZtMWVHM2prNklWN1k5cXY4UElCU2FiU3JHeTRvM3B1Q0p2NVpjdlBqTkJlVm94U3BHaHI3Y05icFlhLWFWaThFUjRtWnVNN3Q0ZTdTemNNUGFQdlI4cnVxRGxDelZiVTV6WHdyVVBMVi02cW8xTV80ZzhSV0tfT2NtUDNDbnFkdUp1dmJXRjhrUU9RNWdiaHdPNUU2LUFWUHdFazFaVG1qUVpLSVJlVDBaeUJIUmI5Z1VXeFliYk9RUFdrY29lSW9Lc18wVWVZZWVHRnBiSWNrdHExRGlVZUx1TVVBSXZaV244eHBab2hnUmJudXE4U3NkZ0x0Mm1KZTBSa3c2d1l0SDl0VlZTNzk1MUdwQ0lhVnVmdG4ydjlycVdXQmtlaHZ4MWd2R01wUnJOcklLTVFBX1ZhbUxaU1VpMnRr",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xY1ZEc1IzWGpqT29IYUJFeUc0d19BeHRMV2JBRF95OUlQZV9pMkNRMFprNzNfdUxGQWw0MFgwcTJ6NWZOZEZuOTdrbzg",
     "sourceName": "في الجول",
     "category": "كرة قدم",
-    "publishedAt": "2026-12-27T18:53:00.000Z"
-  },
-  {
-    "id": "d0931ade20b819e5",
-    "title": "30 و3.. ناصر ماهر يتقدم لـ بيراميدز أمام الزمالك",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zb1dfTFJZbVpUSlV4RzZjaEdTN0JhRUViSlMtM0lYLWVlSzlWNHJXSTBLT09qUHMwMWYtRjFsa2lDaVhXNk5INGdudkR1Mk5m0gH-AkFVX3lxTE5qZ3MxUThTQks1VVFfZFlmLVpCbEUycncxVE1BRHdwMlhwRHF5RkJTOWZ2dzVDUHpvbXB0R09ScjNudXlfQ2l1T0o5WUJoVTZjRzV1aUZsa1Q0eDMxZk9GbWttUnlBOWxKSUFDME80ZWFmSXpUNVZuQ1J3Um92VEpFdTVERzJ3LS1kUDBTdEc3M21keHplR2NOTG1QZzhCQUcwNEdwaG1LUWN3a0RzWVZmVmk4SVBXZU4waG5FTlZTMzMzVXN4NjI2Wm5YRnBxeTFkTi1LMDJCeEhkMGIwT2NweW9aelJBTVBQc1EzcmxWMW81NUpXVzN5LVZ5ZWF5UlB3ZVRITnJVYVJjcnp0czJsR1hzRHJQTVctaTNrdmlYU2JQaGkzYUZtbEYwT2toVDRPX2s0dnA2WFg0OXd6ZG5kU0pTMHBDWnlhSGRFa0I4V1dUMWZvb1RLOHl0eXpjQTdtWURCdFBnVTJvWkZGelQ0YS03Z1BEOVNDX2hqNEE",
-    "sourceName": "في الجول",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-27T18:21:00.000Z"
+    "publishedAt": "2026-12-27T18:56:00.000Z"
   },
   {
     "id": "4d39da543c2eadb5",
