@@ -8,12 +8,14 @@ class AppSettings {
     this.fontScale = AppConstants.fontScaleNormal,
     this.disabledSources = const <String>{},
     this.breakingAlertsEnabled = false,
+    this.defaultCategory = AppConstants.categoryAll,
   });
 
   final ThemeMode themeMode;
   final double fontScale;
   final Set<String> disabledSources;
   final bool breakingAlertsEnabled;
+  final String defaultCategory;
 
   bool get isDarkMode => themeMode == ThemeMode.dark;
 
@@ -25,6 +27,7 @@ class AppSettings {
     double? fontScale,
     Set<String>? disabledSources,
     bool? breakingAlertsEnabled,
+    String? defaultCategory,
   }) {
     return AppSettings(
       themeMode: themeMode ?? this.themeMode,
@@ -32,6 +35,7 @@ class AppSettings {
       disabledSources: disabledSources ?? this.disabledSources,
       breakingAlertsEnabled:
           breakingAlertsEnabled ?? this.breakingAlertsEnabled,
+      defaultCategory: defaultCategory ?? this.defaultCategory,
     );
   }
 }

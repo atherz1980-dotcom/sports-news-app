@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/utils/share_helper.dart';
 import '../../../core/utils/time_ago_ar.dart';
 import '../../../data/models/news_article.dart';
 import 'article_image.dart';
@@ -40,18 +41,18 @@ class NewsCard extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              if (article.hasImage) ...[
-                Hero(
-                  tag: 'article_image_${article.id}',
-                  child: ArticleImage(
-                    imageUrl: article.imageUrl,
-                    width: 108,
-                    height: 92,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
+              Hero(
+                tag: 'article_image_${article.id}',
+                child: ArticleImage(
+                  imageUrl: article.imageUrl,
+                  sourceName: article.sourceName,
+                  category: article.category,
+                  width: 108,
+                  height: 96,
+                  borderRadius: BorderRadius.circular(12),
                 ),
-                const SizedBox(width: 12),
-              ],
+              ),
+              const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -65,7 +66,8 @@ class NewsCard extends StatelessWidget {
                               vertical: 2,
                             ),
                             decoration: BoxDecoration(
-                              color: theme.breakingAccent.withValues(alpha: 0.14),
+                              color:
+                                  theme.breakingAccent.withValues(alpha: 0.14),
                               borderRadius: BorderRadius.circular(6),
                             ),
                             child: Text(
@@ -126,7 +128,7 @@ class NewsCard extends StatelessWidget {
                           ),
                         ),
                         Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 6),
+                          padding: const EdgeInsets.symmetric(horizontal: 5),
                           child: Text(
                             '•',
                             style: theme.textTheme.bodySmall?.copyWith(
@@ -134,16 +136,32 @@ class NewsCard extends StatelessWidget {
                             ),
                           ),
                         ),
-                        Text(
-                          formatTimeAgoAr(article.publishedAt),
-                          style: theme.textTheme.bodySmall?.copyWith(
-                            color: theme.textMutedColor,
+                        Flexible(
+                          child: Text(
+                            formatTimeAgoAr(article.publishedAt),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.bodySmall?.copyWith(
+                              color: theme.textMutedColor,
+                            ),
                           ),
                         ),
-                        const Spacer(),
+                        const SizedBox(width: 4),
+                        InkWell(
+                          onTap: () => ShareHelper.shareArticle(article),
+                          borderRadius: BorderRadius.circular(18),
+                          child: Padding(
+                            padding: const EdgeInsets.all(4),
+                            child: Icon(
+                              Icons.share_outlined,
+                              size: 17,
+                              color: theme.textMutedColor,
+                            ),
+                          ),
+                        ),
                         InkWell(
                           onTap: onToggleBookmark,
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(18),
                           child: Padding(
                             padding: const EdgeInsets.all(4),
                             child: Icon(

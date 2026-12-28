@@ -71,6 +71,9 @@ class BreakingCarousel extends StatelessWidget {
                             tag: 'breaking_image_${article.id}',
                             child: ArticleImage(
                               imageUrl: article.imageUrl,
+                              sourceName: article.sourceName,
+                              category: article.category,
+                              isLarge: true,
                               fit: BoxFit.cover,
                             ),
                           ),

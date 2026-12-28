@@ -124,6 +124,70 @@ class SettingsView extends StatelessWidget {
                       ],
                     ),
                   ),
+                  Divider(color: theme.subtleBorder),
+                  Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Icon(
+                              Icons.bookmark_added_outlined,
+                              size: 20,
+                              color: theme.sportsAccent,
+                            ),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    'التصنيف الافتراضي عند فتح التطبيق',
+                                    style: theme.textTheme.titleSmall,
+                                  ),
+                                  Text(
+                                    'تُحفظ تفضيلاتك تلقائياً وتُطبّق في الرئيسية',
+                                    style: theme.textTheme.bodySmall,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 8,
+                          children: AppConstants.categories.map((category) {
+                            final selected =
+                                settings.defaultCategory == category;
+                            return ChoiceChip(
+                              label: Text(category),
+                              selected: selected,
+                              showCheckmark: false,
+                              selectedColor:
+                                  theme.sportsAccent.withValues(alpha: 0.16),
+                              backgroundColor: theme.chipSurface,
+                              side: BorderSide(
+                                color: selected
+                                    ? theme.sportsAccent
+                                    : theme.subtleBorder,
+                              ),
+                              labelStyle:
+                                  theme.textTheme.labelMedium?.copyWith(
+                                color: selected
+                                    ? theme.sportsAccent
+                                    : theme.textSecondaryColor,
+                              ),
+                              onSelected: (_) => settingsController
+                                  .setDefaultCategory(category),
+                            );
+                          }).toList(),
+                        ),
+                      ],
+                    ),
+                  ),
                 ],
               ),
               const SizedBox(height: 22),

@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../../../../core/theme/app_colors.dart';
+import '../../../../core/utils/share_helper.dart';
 import '../../../../core/utils/time_ago_ar.dart';
 import '../../../../core/utils/url_launcher_helper.dart';
 import '../../../../data/models/news_article.dart';
@@ -31,17 +31,7 @@ class ArticleDetailView extends StatelessWidget {
     }
   }
 
-  Future<void> _shareArticle() async {
-    final text = '${article.title}\n\n'
-        'المصدر: ${article.sourceName}\n'
-        '${article.articleUrl}';
-    await SharePlus.instance.share(
-      ShareParams(
-        text: text,
-        subject: article.title,
-      ),
-    );
-  }
+  Future<void> _shareArticle() => ShareHelper.shareArticle(article);
 
   @override
   Widget build(BuildContext context) {
@@ -105,18 +95,19 @@ class ArticleDetailView extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        if (article.hasImage) ...[
-                          Hero(
-                            tag: '${heroTagPrefix}_${article.id}',
-                            child: ArticleImage(
-                              imageUrl: article.imageUrl,
-                              width: double.infinity,
-                              height: 240,
-                              borderRadius: BorderRadius.circular(20),
-                            ),
+                        Hero(
+                          tag: '${heroTagPrefix}_${article.id}',
+                          child: ArticleImage(
+                            imageUrl: article.imageUrl,
+                            sourceName: article.sourceName,
+                            category: article.category,
+                            isLarge: true,
+                            width: double.infinity,
+                            height: 230,
+                            borderRadius: BorderRadius.circular(20),
                           ),
-                          const SizedBox(height: 18),
-                        ],
+                        ),
+                        const SizedBox(height: 18),
                         Wrap(
                           spacing: 8,
                           runSpacing: 8,

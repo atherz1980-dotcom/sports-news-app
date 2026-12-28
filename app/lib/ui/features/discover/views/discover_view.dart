@@ -26,9 +26,15 @@ class DiscoverView extends StatefulWidget {
 
 class _DiscoverViewState extends State<DiscoverView> {
   final TextEditingController _searchController = TextEditingController();
-  String _selectedCategory = AppConstants.categoryAll;
+  late String _selectedCategory;
   String? _selectedSource;
   String _query = '';
+
+  @override
+  void initState() {
+    super.initState();
+    _selectedCategory = widget.settingsController.settings.defaultCategory;
+  }
 
   @override
   void dispose() {

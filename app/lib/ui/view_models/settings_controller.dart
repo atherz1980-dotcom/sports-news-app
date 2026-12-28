@@ -62,4 +62,11 @@ class SettingsController extends ChangeNotifier {
     notifyListeners();
     await _repository.saveSettings(_settings);
   }
+
+  Future<void> setDefaultCategory(String category) async {
+    if (_settings.defaultCategory == category) return;
+    _settings = _settings.copyWith(defaultCategory: category);
+    notifyListeners();
+    await _repository.saveSettings(_settings);
+  }
 }

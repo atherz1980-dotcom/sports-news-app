@@ -1,6 +1,6 @@
 abstract final class AppConstants {
   static const String appName = 'نبض الرياضة';
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.1.0';
   static const String appTagline = 'تغطية رياضية لحظة بلحظة بمعمارية مجانية 100%';
 
   static const String newsFeedUrl = String.fromEnvironment(
@@ -21,6 +21,7 @@ abstract final class AppConstants {
   static const String fontScaleKey = 'nabd_font_scale_v1';
   static const String disabledSourcesKey = 'nabd_disabled_sources_v1';
   static const String breakingAlertsEnabledKey = 'nabd_breaking_alerts_v1';
+  static const String defaultCategoryKey = 'nabd_default_category_v1';
 
   static const String categoryAll = 'الكل';
   static const List<String> categories = [

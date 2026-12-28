@@ -118,24 +118,46 @@ class NewsController extends ChangeNotifier {
     }
   }
 
-  List<NewsArticle> visibleArticles(Set<String> disabledSources) {
-    if (disabledSources.isEmpty) return _allArticles;
-    return _allArticles
-        .where((article) => !disabledSources.contains(article.sourceName))
-        .toList();
+  DateTime? get latestFeedTimestamp {
+    if (_lastUpdated != null) return _lastUpdated;
+    if (_allArticles.isNotEmpty) return _allArticles.first.publishedAt;
+    return null;
   }
 
-  List<NewsArticle> breakingArticles(Set<String> disabledSources) {
-    final visible = visibleArticles(disabledSources);
+  List<NewsArticle> visibleArticles(
+    Set<String> disabledSources, {
+    String category = AppConstants.categoryAll,
+  }) {
+    return _allArticles.where((article) {
+      if (disabledSources.contains(article.sourceName)) return false;
+      if (category != AppConstants.categoryAll && article.category != category) {
+        return false;
+      }
+      return true;
+    }).toList();
+  }
+
+  List<NewsArticle> breakingArticles(
+    Set<String> disabledSources, {
+    String category = AppConstants.categoryAll,
+  }) {
+    final visible = visibleArticles(disabledSources, category: category);
     final withImages = visible.where((a) => a.hasImage).toList();
-    final source =
-        withImages.length >= AppConstants.breakingNewsCount ? withImages : visible;
+    final source = withImages.length >= AppConstants.breakingNewsCount
+        ? withImages
+        : visible;
     return source.take(AppConstants.breakingNewsCount).toList();
   }
 
-  List<NewsArticle> feedArticles(Set<String> disabledSources) {
-    final visible = visibleArticles(disabledSources);
-    final breakingIds = breakingArticles(disabledSources).map((e) => e.id).toSet();
+  List<NewsArticle> feedArticles(
+    Set<String> disabledSources, {
+    String category = AppConstants.categoryAll,
+  }) {
+    final visible = visibleArticles(disabledSources, category: category);
+    final breakingIds = breakingArticles(
+      disabledSources,
+      category: category,
+    ).map((e) => e.id).toSet();
     final remaining =
         visible.where((article) => !breakingIds.contains(article.id)).toList();
     return remaining.isNotEmpty ? remaining : visible;
@@ -156,10 +178,7 @@ class NewsController extends ChangeNotifier {
     String query = '',
   }) {
     final trimmedQuery = query.trim().toLowerCase();
-    return visibleArticles(disabledSources).where((article) {
-      if (category != AppConstants.categoryAll && article.category != category) {
-        return false;
-      }
+    return visibleArticles(disabledSources, category: category).where((article) {
       if (sourceName != null &&
           sourceName.isNotEmpty &&
           article.sourceName != sourceName) {
@@ -167,11 +186,16 @@ class NewsController extends ChangeNotifier {
       }
       if (trimmedQuery.isNotEmpty) {
         final matchesTitle = article.title.toLowerCase().contains(trimmedQuery);
+        final matchesSummary =
+            article.summary.toLowerCase().contains(trimmedQuery);
         final matchesSource =
             article.sourceName.toLowerCase().contains(trimmedQuery);
         final matchesCategory =
             article.category.toLowerCase().contains(trimmedQuery);
-        if (!matchesTitle && !matchesSource && !matchesCategory) {
+        if (!matchesTitle &&
+            !matchesSummary &&
+            !matchesSource &&
+            !matchesCategory) {
           return false;
         }
       }

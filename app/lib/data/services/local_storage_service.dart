@@ -92,11 +92,19 @@ class LocalStorageService {
     final breakingAlertsEnabled =
         _prefs.getBool(AppConstants.breakingAlertsEnabledKey) ?? false;
 
+    final rawDefaultCategory =
+        _prefs.getString(AppConstants.defaultCategoryKey);
+    final defaultCategory = (rawDefaultCategory != null &&
+            AppConstants.categories.contains(rawDefaultCategory))
+        ? rawDefaultCategory
+        : AppConstants.categoryAll;
+
     return AppSettings(
       themeMode: themeMode,
       fontScale: fontScale,
       disabledSources: disabledList.toSet(),
       breakingAlertsEnabled: breakingAlertsEnabled,
+      defaultCategory: defaultCategory,
     );
   }
 
@@ -113,6 +121,10 @@ class LocalStorageService {
     await _prefs.setBool(
       AppConstants.breakingAlertsEnabledKey,
       settings.breakingAlertsEnabled,
+    );
+    await _prefs.setString(
+      AppConstants.defaultCategoryKey,
+      settings.defaultCategory,
     );
   }
 }

@@ -2,11 +2,12 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
+import 'core/config/feature_flags.dart';
 import 'data/repositories/news_repository.dart';
 import 'data/repositories/settings_repository.dart';
+import 'data/services/fcm_notification_service.dart';
 import 'data/services/local_storage_service.dart';
 import 'data/services/news_api_service.dart';
-import 'data/services/notification_service.dart';
 import 'ui/view_models/news_controller.dart';
 import 'ui/view_models/settings_controller.dart';
 
@@ -19,7 +20,9 @@ Future<void> main() async {
   ]);
 
   final storageService = await LocalStorageService.create();
-  final notificationService = LocalNotificationService();
+  final notificationService = NotificationServiceFactory.create(
+    fcmEnabled: FeatureFlags.enableFcm,
+  );
   await notificationService.initialize();
 
   final apiService = NewsApiService();
