@@ -1,18 +1,5 @@
 [
   {
-    "id": "tsdb-2493655",
-    "league": "Israeli Premier League",
-    "homeTeam": "Hapoel Haifa",
-    "awayTeam": "Maccabi Netanya",
-    "homeScore": null,
-    "awayScore": null,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s51yht1781805956.png",
-    "status": "upcoming",
-    "kickoffTime": "2026-12-30T17:45:00.000Z",
-    "date": "2026-12-30"
-  },
-  {
     "id": "tsdb-2493657",
     "league": "Israeli Premier League",
     "homeTeam": "Hapoel Ramat Gan",
@@ -362,5 +349,18 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-08T19:30:00.000Z",
     "date": "2027-01-08"
+  },
+  {
+    "id": "tsdb-2493655",
+    "league": "Israeli Premier League",
+    "homeTeam": "Hapoel Haifa",
+    "awayTeam": "Maccabi Netanya",
+    "homeScore": 0,
+    "awayScore": 0,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s51yht1781805956.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-30T17:45:00.000Z",
+    "date": "2026-12-30"
   }
 ]
