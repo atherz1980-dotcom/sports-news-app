@@ -1,18 +1,5 @@
 [
   {
-    "id": "espn-eng.1-401879194",
-    "league": "الدوري الإنجليزي الممتاز",
-    "homeTeam": "Aston Villa",
-    "awayTeam": "Liverpool",
-    "homeScore": 2,
-    "awayScore": 5,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "status": "live",
-    "kickoffTime": "2026-12-30T20:15:00.000Z",
-    "date": "2026-12-30"
-  },
-  {
     "id": "espn-ksa.1-401900844",
     "league": "دوري روشن السعودي",
     "homeTeam": "Al Ettifaq",
@@ -245,6 +232,19 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-08T19:30:00.000Z",
     "date": "2027-01-08"
+  },
+  {
+    "id": "espn-eng.1-401879194",
+    "league": "الدوري الإنجليزي الممتاز",
+    "homeTeam": "Aston Villa",
+    "awayTeam": "Liverpool",
+    "homeScore": 2,
+    "awayScore": 5,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-30T20:15:00.000Z",
+    "date": "2026-12-30"
   },
   {
     "id": "espn-eng.1-401879189",
