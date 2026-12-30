@@ -1,5 +1,44 @@
 [
   {
+    "id": "tsdb-2493655",
+    "league": "Israeli Premier League",
+    "homeTeam": "Hapoel Haifa",
+    "awayTeam": "Maccabi Netanya",
+    "homeScore": null,
+    "awayScore": null,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s51yht1781805956.png",
+    "status": "upcoming",
+    "kickoffTime": "2026-12-30T17:45:00.000Z",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "tsdb-2493657",
+    "league": "Israeli Premier League",
+    "homeTeam": "Hapoel Ramat Gan",
+    "awayTeam": "Hapoel Tel-Aviv",
+    "homeScore": null,
+    "awayScore": null,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/p7r2td1781805776.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
+    "status": "upcoming",
+    "kickoffTime": "2026-12-30T18:00:00.000Z",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "tsdb-2493653",
+    "league": "Israeli Premier League",
+    "homeTeam": "Maccabi Tel Aviv",
+    "awayTeam": "Hapoel Be'er Sheva",
+    "homeScore": null,
+    "awayScore": null,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/oeer261781239315.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
+    "status": "upcoming",
+    "kickoffTime": "2026-12-30T18:30:00.000Z",
+    "date": "2026-12-30"
+  },
+  {
     "id": "espn-ksa.1-401900844",
     "league": "دوري روشن السعودي",
     "homeTeam": "Al Ettifaq",
@@ -257,45 +296,6 @@
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "status": "finished",
     "kickoffTime": "2026-12-29T19:30:00.000Z",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "tsdb-2493654",
-    "league": "Israeli Premier League",
-    "homeTeam": "Beitar Jerusalem",
-    "awayTeam": "Bnei Sakhnin",
-    "homeScore": 2,
-    "awayScore": 0,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/u65rj91781805478.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-29T18:00:00.000Z",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "tsdb-2493656",
-    "league": "Israeli Premier League",
-    "homeTeam": "Hapoel Petah Tikva",
-    "awayTeam": "Maccabi Haifa",
-    "homeScore": 2,
-    "awayScore": 5,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-29T17:45:00.000Z",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "tsdb-2493658",
-    "league": "Israeli Premier League",
-    "homeTeam": "Hapoel Ironi Kiryat Shmona",
-    "awayTeam": "Hapoel Jerusalem",
-    "homeScore": 0,
-    "awayScore": 1,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-29T17:30:00.000Z",
     "date": "2026-12-29"
   },
   {
