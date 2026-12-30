@@ -260,6 +260,19 @@
     "date": "2027-01-02"
   },
   {
+    "id": "espn-ger.1-401884691",
+    "league": "الدوري الألماني",
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "Mainz",
+    "homeScore": null,
+    "awayScore": null,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "status": "upcoming",
+    "kickoffTime": "2027-01-08T19:30:00.000Z",
+    "date": "2027-01-08"
+  },
+  {
     "id": "espn-eng.1-401879192",
     "league": "الدوري الإنجليزي الممتاز",
     "homeTeam": "Everton",
@@ -297,44 +310,5 @@
     "status": "finished",
     "kickoffTime": "2026-12-29T19:30:00.000Z",
     "date": "2026-12-29"
-  },
-  {
-    "id": "espn-ger.1-401884693",
-    "league": "الدوري الألماني",
-    "homeTeam": "Schalke 04",
-    "awayTeam": "Borussia Mönchengladbach",
-    "homeScore": 2,
-    "awayScore": 1,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-20T18:30:00.000Z",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "espn-ger.1-401884694",
-    "league": "الدوري الألماني",
-    "homeTeam": "1. FC Union Berlin",
-    "awayTeam": "TSG Hoffenheim",
-    "homeScore": 1,
-    "awayScore": 5,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-20T16:30:00.000Z",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "espn-ger.1-401884697",
-    "league": "الدوري الألماني",
-    "homeTeam": "SC Freiburg",
-    "awayTeam": "VfB Stuttgart",
-    "homeScore": 2,
-    "awayScore": 1,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-    "status": "finished",
-    "kickoffTime": "2026-12-20T14:30:00.000Z",
-    "date": "2026-12-20"
   }
 ]
