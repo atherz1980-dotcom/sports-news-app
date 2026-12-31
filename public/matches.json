@@ -1,15 +1,15 @@
 [
   {
-    "id": "espn-ksa.1-401900842",
+    "id": "espn-ksa.1-401900843",
     "league": "دوري روشن السعودي",
-    "homeTeam": "Al Kholood",
-    "awayTeam": "Al Hazem",
-    "homeScore": 0,
-    "awayScore": 2,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+    "homeTeam": "Al Ittihad",
+    "awayTeam": "Al Taawoun",
+    "homeScore": 1,
+    "awayScore": 0,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
     "status": "live",
-    "kickoffTime": "2026-12-31T15:10:00.000Z",
+    "kickoffTime": "2026-12-31T17:00:00.000Z",
     "date": "2026-12-31"
   },
   {
@@ -36,19 +36,6 @@
     "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/02v8ct1656016003.png",
     "status": "upcoming",
     "kickoffTime": "2026-12-31T15:00:00.000Z",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "espn-ksa.1-401900843",
-    "league": "دوري روشن السعودي",
-    "homeTeam": "Al Ittihad",
-    "awayTeam": "Al Taawoun",
-    "homeScore": null,
-    "awayScore": null,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-    "status": "upcoming",
-    "kickoffTime": "2026-12-31T17:00:00.000Z",
     "date": "2026-12-31"
   },
   {
@@ -258,6 +245,19 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-08T19:30:00.000Z",
     "date": "2027-01-08"
+  },
+  {
+    "id": "espn-ksa.1-401900842",
+    "league": "دوري روشن السعودي",
+    "homeTeam": "Al Kholood",
+    "awayTeam": "Al Hazem",
+    "homeScore": 1,
+    "awayScore": 3,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-31T15:10:00.000Z",
+    "date": "2026-12-31"
   },
   {
     "id": "espn-ksa.1-401900844",
