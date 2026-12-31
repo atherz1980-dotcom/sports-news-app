@@ -1,27 +1,14 @@
 [
   {
-    "id": "tsdb-2513840",
-    "league": "Welsh Premier League",
-    "homeTeam": "Cardiff Metropolitan University",
-    "awayTeam": "Barry Town United",
-    "homeScore": null,
-    "awayScore": null,
-    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
-    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
-    "status": "upcoming",
-    "kickoffTime": "2026-12-31T12:30:00.000Z",
-    "date": "2026-12-31"
-  },
-  {
     "id": "espn-ksa.1-401900844",
     "league": "دوري روشن السعودي",
     "homeTeam": "Al Ettifaq",
     "awayTeam": "Al Fayha",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 1,
+    "awayScore": 0,
     "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-    "status": "upcoming",
+    "status": "live",
     "kickoffTime": "2026-12-31T13:10:00.000Z",
     "date": "2026-12-31"
   },
@@ -284,5 +271,18 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-08T19:30:00.000Z",
     "date": "2027-01-08"
+  },
+  {
+    "id": "tsdb-2513840",
+    "league": "Welsh Premier League",
+    "homeTeam": "Cardiff Metropolitan University",
+    "awayTeam": "Barry Town United",
+    "homeScore": 2,
+    "awayScore": 0,
+    "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
+    "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-31T12:30:00.000Z",
+    "date": "2026-12-31"
   }
 ]
