@@ -40,6 +40,16 @@
     "publishedAt": "2026-12-31T01:54:32.000Z"
   },
   {
+    "id": "0f2a4cb8fbf00e4b",
+    "title": "مباراة مسار و الانتاج الحربي",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
+    "imageUrl": "",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNZVdBV29pQ211TEdlX1RoTklDNGRKVU05TE1RVFppTzJRQWNhR1VnVF9GVmZpNW1iLVp6X2tCVnRlNUhOQU9aNkd4WVhnY1RZbDI1R3prNnhQZ1puMlVjOHBVZUdxazBpQzczN3FFWENMVVV2NzRfZS1FSlltVVNlVkt2Z0xoblNuUUNjWVR3MExMdmRMSURNT1BmYXFRWndlVVQxM1JzY0dHLUZUWm9NU0lkaGJfcEEwWGNmODdncEpvOUZnbjg2STlYZ3FrYkNjcFBjYUlMSGlERHVMcFh4eU5LUUhjV0htQ0MwMWhJVWpaMFFIdEZRbmtoemhmcmp6MGdtaGhLMzlXdEJNZ01hcVFIV0xCcV83QVdmUFhOaExLTlVQZjhRb3ZzMkNIb2ZUS1JzZmlvYUdxUW9DN2dMR0lCMmx0eGF1MkxvWnd6VmVISlA1QmZ5Nk0zMXZOTGVoZ0JFVXJyNFpoRnZQRzlsenNfSG1mWlZSWFJyV3dmZlFkNGl6MnUtTg",
+    "sourceName": "يلاكورة",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-31T01:54:31.000Z"
+  },
+  {
     "id": "c7027c7b31f050ce",
     "title": "مباراة النصر و مسار",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
@@ -88,16 +98,6 @@
     "sourceName": "يلاكورة",
     "category": "كرة قدم",
     "publishedAt": "2026-12-31T01:40:00.000Z"
-  },
-  {
-    "id": "c30f402ce1a5e5af",
-    "title": "\"إنه لاعب أحبه\".. أرتيتا يستبعد رحيل لويس سكِيلي",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQaTNjSXpUYTZVT0FRR2NRdzMtVGJadVhYd3RIX2tSclA1ME10bGRxR3FIV0F5ekgzVnlad0dOYTRRWWhBME5pdlRGbWdBdTJWQVBlZmNRNGtsRWVSMGRCbG9kR1V6dnN4YUJaYklXVDMxSzlySXVpSi1FRklMazNIek9acmVWWktfbUJmcTlhLVJYVjNIc3B6blpad2lwdGJzMEpLd3otdnd6ZGl4SDJ1VlJpTnZTVS1yZGdaU3dPVkpjZ2VJVDhtVjhNR3ZxbWVWX3Y2RHBWeHlRRkdhS0E5U2lPWUdYeVY2bXRCT1dKR1ZRdk9BZENpTzVOU0xfVzQwZ1luOTJ2VTlJOG1nZlFBaUhPMU1Qc2hYbjFpNm13T29aVm9KdDB5b2pxaC1DZDZZMTFadVJaejA0T0lPY1Z2dU9DTlV0UmlWcy05blQxSkZubHFGeHRlMzdGQVd2Y01UR1dRTGhFeXNPM1F5TGZkNm05UHVaNFBxdjhIQUtCaE43NVRtVnVr0gGMA0FVX3lxTE9SeUliUXdwV19oaG82WUlxM0NqLUpHeUFhRFZ2V2M4YzFxbXZHelNRZDBWb2dCRzhMUVhsVkdGSjdjbWhpZ2FSMERMZDVCQmlJcTkzUG43YzJSUlhCazB1QTJiaXVuUy1ETEpmVE9lTU1VRlUweU1uWkZuVTE5cnE4VDBEZExEa0NIV1J4UXA5VmgxUkR0Ti0zRURwWllLbTFmcTUzZFozSnNybUp4dENLQVpWREJWQXpiS19Hd1YtR1RJZDZ1OUVzcENvRXllTUdnWmJrd2o2X2dOVjFUUF95c1FYbktyZzAtS2Rsd1FMVUlOdEVxcElfSmxaOGJiNjlwaDJiWWZGdmdIcWdIdlAxVHpHX0JCc1h2aWpKUWo1SGt3LVNMdmRDWUhhLVc4ekppMkhCU2hTQWVMZFd6NHBpYzhHSGtCOU5XZzdhNk1QTXdjWGw3NGFkZFlsYTlTd3pxVnk4ay1DVTRYZnYtV0pmenV2aXJmSm9tWjhvTWx2eEtBWXYxaTJqejdpZA",
-    "sourceName": "يلاكورة",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-31T01:19:00.000Z"
   },
   {
     "id": "53dccf81a967989d",
@@ -208,6 +208,16 @@
     "sourceName": "BBC Sport",
     "category": "دوريات أوروبية",
     "publishedAt": "2026-12-30T23:56:18.000Z"
+  },
+  {
+    "id": "f93a4aeb0038a2cc",
+    "title": "من أحلام العقارات إلى \"متلازمة هافانا\".. لهذا يريد ترمب إخضاع كوبا",
+    "summary": "تثير تقارير صحفية بريطانية تساؤلات بشأن دوافع التصعيد الأمريكي ضد كوبا، بين الذرائع الأمنية والمصالح السياسية والعقارية. وتحذر من أن الضغط قد يعزز تماسك النظام ويعمّق الأزمة الإنسانية دون تغيير الحكم.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/politics/2026/12/31/%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%84%d8%aa-%d8%a3%d8%ad%d9%84%d8%a7%d9%85-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a5%d9%84%d9%89?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2026-12-30T23:52:21.000Z"
   },
   {
     "id": "9a96cdb079580d3f",
@@ -370,21 +380,21 @@
     "publishedAt": "2026-12-30T22:00:52.000Z"
   },
   {
-    "id": "3404f17cf8cd8de1",
-    "title": "جدول مباريات اليوم - 31 ديسمبر 2026 - بطولة كأس الأمم الإفريقية",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbTVkbG0tNUVGTllKZk1POXA3N1ZZTkxVQS1BZXdOTnhfVGM1enFPa2ZBb0FLMG51aGE5QW1MRUZ4NEdYNTB2Nzk1ckhvaWdVRF8wdHY3dUtxUnI3enN2dEQ4LUdNRUV4X0xiUjd1RkI4RTVIOGkxU3RuUkJSOGRiRkdHX3JVWURjZGZxb0F6V1dhZ0FTUHZvTk1yV3lRR0xISFlGeVpRc1NXckhGT0w3cFdJX01sYXpvanpGbnVHQkxrMzZDTTB1bFd3bGJBMm5OaWNpUFh4VzJFZ1d3VHNvMEllbnF0OTUxRUZGZXV6WERKWUcxSHlobjgtTHFZTTQ3VG10dzV3RkdVbUVHWWdqcWdoR045dlJuTFVSdQ",
-    "sourceName": "في الجول",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-30T22:00:50.000Z"
-  },
-  {
     "id": "d66bb7c5f59f2c71",
     "title": "جدول مباريات اليوم - 31 ديسمبر 2026 - بطولة كأس السوبر الإفريقي",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
     "imageUrl": "",
     "articleUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbFRWZ3pmejQ5SGE1cUl0UXl4clFYd2stTzQwOXU4X2E2UFNSNVhkLU0xRGdyOElkc1o1d0RlZExqMkgyT3YxMHd6am5qQmlkQlZ5OUhod1RZcUMxdThJS1Eyd01KdERlMzZnN3ZmYmpSLTRZMHRDWUZ3dFBWNFFBel9OZVVsZm9kR0ZYUG50em45NWVWRnB6NDhPMjRMYWR3UF9FRWxqUEhjdlYxcmJtbWtHYnNLV2RxOGo5QnVXMDcySnQwQi1yaW9nLXlkcWttMUtWNHd5UmQ3WnBoY2F2bG1feFNhUkFTREtDSm1lbXZ4Zkp4UzNtckVnQmpabEVHbGM2T2FXV3FvOWpUeldhSjNCc3J0a2pZMWY3UA",
+    "sourceName": "في الجول",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-30T22:00:41.000Z"
+  },
+  {
+    "id": "9b120b8dbc25a7cc",
+    "title": "جدول مباريات اليوم - 31 ديسمبر 2026 - بطولة كأس الكونفدرالية",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
+    "imageUrl": "",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYVB4V0NKTmJ0WG5OVUFYZXRhUFJQUlF4dlJTRlRHR0NxSVRicndDa2E5VU82QmEtQnh2dE5kWTcwLV9xVGhtMzRKaE1Eb1pPYWtYWWQxSkxpb3Zic01DZ2hPVi1VQW5fcFlsbzVxNFBvNkc5OHRSSnlENkttV21ZeVhMTkE2NUpoMTd4QV8zNGhxYVFoaEVCOEZWS2s1VjNiUTNaSFZTZlNEdWR3TXNuUFo1MlI4TWRKQktFRDI0YS1uMzFkNlV3WEg1eWxmNVZkalVBbjlDRngtd1ZvZ2d2UFlwaXlDaG0tUFhVRHNVVFk5UEI3QTZMV0dyX3dvWDZHOXRTWVZCY2dXTUU",
     "sourceName": "في الجول",
     "category": "كرة قدم",
     "publishedAt": "2026-12-30T22:00:41.000Z"
@@ -501,7 +511,7 @@
   },
   {
     "id": "2917ba39ec5fc24f",
-    "title": "بدء سريان هدنة رأس السنة بين أوكرانيا وروسيا",
+    "title": "سريان هدنة رأس السنة بعد تبادل أسرى بين أوكرانيا وروسيا",
     "summary": "بدأت عند منتصف ليل الأربعاء/الخميس هدنة مدتها 48 ساعة بين أوكرانيا وروسيا، توسطت الولايات المتحدة لإقرارها بمناسبة رأس السنة.",
     "imageUrl": "",
     "articleUrl": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d8%af%d8%a1-%d8%b3%d8%b1%d9%8a%d8%a7%d9%86-%d9%87%d8%af%d9%86%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7?traffic_source=rss",
@@ -568,16 +578,6 @@
     "sourceName": "العربية رياضة",
     "category": "دوري سعودي",
     "publishedAt": "2026-12-30T18:43:00.000Z"
-  },
-  {
-    "id": "058ae309fcd66a49",
-    "title": "الأجنحة أولا.. أياكس يغلق باب ضم حمزة عبد الكريم",
-    "summary": "في ضربة لتقارير الميركاتو الشتوي، كشفت تقارير هولندية نقلتها \"سبورت\" أن أياكس أمستردام صرف النظر عن ضم حمزة عبد الكريم، مفضلاً توجيه بوصلته نحو مراكز أخرى كالأجنحة الهجومية.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/sport/2026/12/31/%d8%ad%d9%85%d8%b2%d8%a9-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a3%d9%8a%d8%a7%d9%83%d8%b3-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-30T18:39:51.000Z"
   },
   {
     "id": "09cee30d46d18576",
