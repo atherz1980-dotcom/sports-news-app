@@ -1,15 +1,15 @@
 [
   {
-    "id": "espn-ksa.1-401900844",
+    "id": "espn-ksa.1-401900842",
     "league": "دوري روشن السعودي",
-    "homeTeam": "Al Ettifaq",
-    "awayTeam": "Al Fayha",
-    "homeScore": 2,
+    "homeTeam": "Al Kholood",
+    "awayTeam": "Al Hazem",
+    "homeScore": 0,
     "awayScore": 0,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
     "status": "live",
-    "kickoffTime": "2026-12-31T13:10:00.000Z",
+    "kickoffTime": "2026-12-31T15:10:00.000Z",
     "date": "2026-12-31"
   },
   {
@@ -36,19 +36,6 @@
     "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/02v8ct1656016003.png",
     "status": "upcoming",
     "kickoffTime": "2026-12-31T15:00:00.000Z",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "espn-ksa.1-401900842",
-    "league": "دوري روشن السعودي",
-    "homeTeam": "Al Kholood",
-    "awayTeam": "Al Hazem",
-    "homeScore": null,
-    "awayScore": null,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-    "status": "upcoming",
-    "kickoffTime": "2026-12-31T15:10:00.000Z",
     "date": "2026-12-31"
   },
   {
@@ -273,11 +260,24 @@
     "date": "2027-01-08"
   },
   {
+    "id": "espn-ksa.1-401900844",
+    "league": "دوري روشن السعودي",
+    "homeTeam": "Al Ettifaq",
+    "awayTeam": "Al Fayha",
+    "homeScore": 2,
+    "awayScore": 1,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+    "status": "finished",
+    "kickoffTime": "2026-12-31T13:10:00.000Z",
+    "date": "2026-12-31"
+  },
+  {
     "id": "tsdb-2513840",
     "league": "Welsh Premier League",
     "homeTeam": "Cardiff Metropolitan University",
     "awayTeam": "Barry Town United",
-    "homeScore": 2,
+    "homeScore": 4,
     "awayScore": 0,
     "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
     "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
