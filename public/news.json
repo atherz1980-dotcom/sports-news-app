@@ -10,6 +10,16 @@
     "publishedAt": "2026-12-31T23:46:00.000Z"
   },
   {
+    "id": "a063056695e1e341",
+    "title": "تهديد أمريكي بهجوم محتمل وطهران تتوعد وإسرائيل تفتح ملاجئها",
+    "summary": "تُواصل إيران الرد على تهديدات ترمب من خلال رسائل تحذير وجهها وزير الخارجية الإيراني عباس عراقجي في مدرسة ميناب بمحافظة هرمزجان جنوبي إيران، مؤكدا جاهزية القوات المسلحة لصد أي هجمات أمريكية.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2026-12-31T23:15:33.000Z"
+  },
+  {
     "id": "1cf11477e9d26c61",
     "title": "غاب دون إذن.. اختفاء مهاجم هال سيتي يثير غضب المدرب قبل مباراة سندرلاند",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
@@ -60,16 +70,6 @@
     "publishedAt": "2026-12-31T22:31:14.000Z"
   },
   {
-    "id": "24326c2ccee14948",
-    "title": "جدول مباريات اليوم - 1 يناير 2027 - بطولة الدوري المصري",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVHhUaThhbTNTVUp6MFZJdlNfNXlqaHVFSUNyNGxqTzBvZzZ2ZnpnbWJGZGxIWm5ZLWg1U3doZ3RSTmY2eXZWZTRPY1BfVUpybWw4dDZ3WTlvYzVwU1NCZG9uaTdabnFXVUFDcy0wVGJRZV9tNXdEOXJQSUI1M0xUU2ZsQVlVSnBMN01oaVRnRVFnWDlSZjE0dFJ3ZU5sclV6SEJlMS1SbjR3V1JoR1hIamR1U3MwMlhnekxKZW9VVUhlYl9LXzg2SjFaQTdjeTkxNzlmYVAxaGpJdzNlcm50RVNmUThLRG5mekdJVV94Z3lKV0k",
-    "sourceName": "في الجول",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-31T22:03:20.000Z"
-  },
-  {
     "id": "2e6a99f99cd6d826",
     "title": "جدول مباريات اليوم - 1 يناير 2027 - بطولة كأس الكونفدرالية",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
@@ -118,6 +118,16 @@
     "sourceName": "في الجول",
     "category": "كرة قدم",
     "publishedAt": "2026-12-31T22:00:31.000Z"
+  },
+  {
+    "id": "c9e4fbb28b1a9177",
+    "title": "جدول مباريات اليوم - 1 يناير 2027 - بطولة الدوري المصري",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع في الجول.",
+    "imageUrl": "",
+    "articleUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeGhxWThQNXNMcTFlVUlmamplTnI3Q051LVRpTWExOFJPZHVUNXJZbTlvZU9HMmFORU9lU1puT3ctR05vdEVVZlRJS0xkcklCR2VqWVR5MmVpaFRIN3RhVmdtY0hfSzYzdFd3bGk1czhWcjJkRFJZa0hRejN6aXA4RDVsWVRtekd6ZFVjbm9idWx3ZXNGT2laaU45bU9kN3dtZEpLVFF2UDdUaEJOT2c4NW1ndXMybFdoT1dxSkFhM3hjNXhHZzVqcGcxQlNaTHlpbVo1RGhIQWgxdm81aWRzRHdzOGtBTk5lZnlJSDBOc3MxY2s",
+    "sourceName": "في الجول",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-31T22:00:06.000Z"
   },
   {
     "id": "28e01ba8da7ec208",
@@ -408,16 +418,6 @@
     "sourceName": "الجزيرة رياضة",
     "category": "رياضات أخرى",
     "publishedAt": "2026-12-31T18:44:43.000Z"
-  },
-  {
-    "id": "f7e44619ac48a358",
-    "title": "أمير قطر والرئيس الأمريكي يبحثان جهود خفض التصعيد وتجنب اتساع الصراع بالمنطقة",
-    "summary": "أمير قطر الشيخ تميم بن حمد آل ثاني يبحث هاتفيا مع الرئيس الأمريكي دونالد ترمب جهود خفض التصعيد في الشرق الأوسط، والأوضاع في غزة وسوريا، وحرية الملاحة البحرية.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/news/2027/1/1/%d8%a3%d9%85%d9%8a%d8%b1-%d9%82%d8%b7%d8%b1-%d9%88%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%a8%d8%ad%d8%ab%d8%a7%d9%86-%d8%ac%d9%87%d9%88%d8%af?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-31T18:35:37.000Z"
   },
   {
     "id": "be4c302da1674bd6",
