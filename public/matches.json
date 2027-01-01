@@ -1,18 +1,5 @@
 [
   {
-    "id": "espn-eng.1-401879182",
-    "league": "الدوري الإنجليزي الممتاز",
-    "homeTeam": "Leeds United",
-    "awayTeam": "Everton",
-    "homeScore": 3,
-    "awayScore": 0,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "status": "live",
-    "kickoffTime": "2027-01-01T20:00:00.000Z",
-    "date": "2027-01-01"
-  },
-  {
     "id": "espn-ita.1-401875057",
     "league": "الدوري الإيطالي",
     "homeTeam": "Cagliari",
@@ -206,6 +193,19 @@
     "status": "upcoming",
     "kickoffTime": "2027-01-08T19:30:00.000Z",
     "date": "2027-01-08"
+  },
+  {
+    "id": "espn-eng.1-401879182",
+    "league": "الدوري الإنجليزي الممتاز",
+    "homeTeam": "Leeds United",
+    "awayTeam": "Everton",
+    "homeScore": 3,
+    "awayScore": 1,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "status": "finished",
+    "kickoffTime": "2027-01-01T20:00:00.000Z",
+    "date": "2027-01-01"
   },
   {
     "id": "espn-ksa.1-401900840",
