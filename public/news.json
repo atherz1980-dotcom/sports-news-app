@@ -1,8 +1,48 @@
 [
   {
+    "id": "9f15406648d1369b",
+    "title": "جيل جديد من الذاكرة.. هل يصبح الذكاء الاصطناعي أسرع وأقل كلفة؟",
+    "summary": "تتنافس شركات أشباه الموصلات على تطوير ذاكرات فائقة السرعة لدعم معالجات الذكاء الاصطناعي، عبر زيادة سعة نقل البيانات وتحسين كفاءة الطاقة، بما ينعكس على أداء مراكز البيانات وتكاليف تشغيلها.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/tech/2027/1/1/%d8%ac%d9%8a%d9%84-%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d9%87%d9%84-%d9%8a%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2027-01-01T02:30:00.000Z"
+  },
+  {
+    "id": "5fcaadb9cf9e2ba3",
+    "title": "فيديو.. المغربي حمد الله يتربع على عرش هدافي الدوري السعودي",
+    "summary": "عبد الرزاق حمد الله يزيح عمر السومة عن عرش الهدافين التاريخيين للدوري السعودي، ويحتفل بإنجاز طال انتظاره في ليلة استثنائية شهدت تصفيق جماهير الاتحاد له رغم هز شباك فريقها.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/sport/2027/1/1/%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "دوري سعودي",
+    "publishedAt": "2027-01-01T02:04:52.000Z"
+  },
+  {
+    "id": "e5a33d4adc34c473",
+    "title": "في أولى ساعات العام الجديد.. شهداء ومصابون بقصف إسرائيلي على غزة",
+    "summary": "في أول يوم من العام الجديد، واصل جيش الاحتلال الإسرائيلي قصف مناطق في قطاع غزة، مما أسفر عن سقوط شهداء وجرحى.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/news/2027/1/1/%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d9%84-6-%d8%b4%d9%87%d8%af%d8%a7%d8%a1-%d8%a8%d9%8a%d9%86%d9%87%d9%85-%d8%b7%d9%81%d9%84-%d8%a8%d9%82%d8%b5%d9%81-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2027-01-01T02:02:31.000Z"
+  },
+  {
+    "id": "4f250cece0308aba",
+    "title": "شاهد.. ماذا يتمنى أطفال غزة واليمن والسودان وإيران في 2027؟",
+    "summary": "من أم درمان في قلب السودان إلى قطاع غزة المنكوب في فلسطين وتعز المحاصرة جنوبي اليمن، وطهران التي لا يفارقها شبح الحرب، يبث أطفال يسكنهم الخوف كلماتهم الصغيرة وأمنياتهم الكبيرة مع نهاية عام أليم.",
+    "imageUrl": "",
+    "articleUrl": "https://www.aljazeera.net/politics/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%aa%d9%85%d9%86%d9%89-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9-%d9%88%d8%a7%d9%84%d9%8a%d9%85%d9%86?traffic_source=rss",
+    "sourceName": "الجزيرة رياضة",
+    "category": "رياضات أخرى",
+    "publishedAt": "2027-01-01T01:39:13.000Z"
+  },
+  {
     "id": "cd75baa5fc2ffdad",
     "title": "ترمب يعيّن لي زيلدين سفيرا بالإنابة لدى الأمم المتحدة",
-    "summary": "كتب الرئيس الأمريكي دونالد ترمب -على منصته \"تروث سوشال\"- أن لي زيلدين \"لن يكتفي بالتزام تحقيق السلام والاستقرار في أنحاء العالم فحسب، بل سيحرص أيضا على أن تُعرف أمريكا بأنها تجلب السلام بالقوة\".",
+    "summary": "كتب الرئيس الأمريكي دونالد ترمب -على منصته \"تروث سوشيال\"- أن لي زيلدين \"لن يكتفي بالتزام تحقيق السلام والاستقرار في أنحاء العالم فحسب، بل سيحرص أيضا على أن تُعرف أمريكا بأنها تجلب السلام بالقوة\".",
     "imageUrl": "",
     "articleUrl": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%8a%d9%86-%d9%85%d8%af%d9%8a%d8%b1-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9?traffic_source=rss",
     "sourceName": "الجزيرة رياضة",
@@ -41,7 +81,7 @@
   },
   {
     "id": "a063056695e1e341",
-    "title": "تهديد أمريكي بهجوم محتمل وطهران تتوعد وإسرائيل تفتح ملاجئها",
+    "title": "وعيد في طهران واستنفار بإسرائيل وترمب يستبعد أي ضربة وشيكة",
     "summary": "تُواصل إيران الرد على تهديدات ترمب من خلال رسائل تحذير وجهها وزير الخارجية الإيراني عباس عراقجي في مدرسة ميناب بمدينة ميناب بمحافظة هرمزغان الإيرانية، مؤكدا جاهزية القوات المسلحة لصد أي هجمات أمريكية.",
     "imageUrl": "",
     "articleUrl": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
@@ -178,6 +218,16 @@
     "sourceName": "يلاكورة",
     "category": "كرة قدم",
     "publishedAt": "2026-12-31T21:43:00.000Z"
+  },
+  {
+    "id": "fd8add20d59b1877",
+    "title": "الظهور الأول لقميص محمد عبد الناصر بقميص الأهلي (صور)",
+    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
+    "imageUrl": "",
+    "articleUrl": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNNEtTb0RpUVc2Zng2X0tUNkNudWtReW1hQjVJUHNHdjRaQ2JVYWYwZzZKbDF3NVhGbTJGN29qYjhqYkRsWUVfdGF5YzRSZFpSUXhqeU1FSG9JMlJzcDVheXd3WjlIS2RoNjRHcmczYm5JZEN4emlxZ3doOGk4enVDeUZGUHVXMTVPV3VlWE9WeXBBR0dKd3BnTE1ELWQ5b2xhSE04MEd6Wk0zLUc0YlBUOWo4T05DYUZjSXRkNU5LRDJCRUJrNm10aGdhRHdYWmlZa2p5VkxHNE9MMkdrcnZXS2NnYlZ1azI1UlZSYkJiNm5CVlZjZnZVNkc4X3M4czdFS2ZGdDRDS2dCeGh3NGJmVEV1MklRNWkzWk9POXFnWkhGaEVHYU94UDRPZUJjWUprZWVnMm9Sbjd4NDlpOWw2SXdrc21JblNsWS1qWFBPV3BBZGZKVXgwM0U4a0JCU0dzYTM3UFJUWXhydnJiWWt5TFI5QUw5cDI1bDljUV9vMG9xYVZWb0k2TjdNelM2TGlEMzMxQ21pQU5ndE1FWlVadUZMM2dqcEM4bi1PNkhubDZJak55T2c",
+    "sourceName": "يلاكورة",
+    "category": "كرة قدم",
+    "publishedAt": "2026-12-31T21:28:00.000Z"
   },
   {
     "id": "855876eabe151928",
@@ -330,26 +380,6 @@
     "publishedAt": "2026-12-31T19:43:00.000Z"
   },
   {
-    "id": "eef5707f884ccfd7",
-    "title": "بعد خضوعه لجراحة في روما.. إنزاغي يعود لقيادة الهلال أمام النصر",
-    "summary": "ديربي سعودي مرتقب، وقمة لا تفوّت بين الهلال والنصر، حيث الصراع على القمة متواصل ومن يكسب الرهان قد يخطو خطوة نحو الفوز باللقب.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/sport/2027/1/1/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%8a%d9%86%d9%87%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%84%d9%84%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d8%a3%d9%85%d8%a7%d9%85?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "دوري سعودي",
-    "publishedAt": "2026-12-31T19:30:00.000Z"
-  },
-  {
-    "id": "a76e68fa2a88e94c",
-    "title": "\"لديهم المال\".. سائق يخدع مسنّة ويستولي على 26 ألف دولار أجراً لرحلة قصيرة",
-    "summary": "رحلة قصيرة إلى المنزل تكلف مسنّة أكثر من 26 ألف دولار والشرطة تقبض على السائق المحتال.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/misc/2027/1/1/%d9%84%d8%af%d9%8a%d9%87%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d9%84-%d8%b3%d8%a7%d8%a6%d9%82-%d9%8a%d8%ae%d8%af%d8%b9-%d9%85%d8%b3%d9%86%d8%a9-%d9%88%d9%8a%d8%b3%d8%aa%d9%88%d9%84%d9%8a?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "رياضات أخرى",
-    "publishedAt": "2026-12-31T19:22:51.000Z"
-  },
-  {
     "id": "a9f5779ccca2508d",
     "title": "رونالدو وسالم وفيلكس.. 11 لاعباً في الفترة الحرة يوم ديربي النصر والهلال",
     "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع العربية رياضة.",
@@ -358,26 +388,6 @@
     "sourceName": "العربية رياضة",
     "category": "دوري سعودي",
     "publishedAt": "2026-12-31T19:22:00.000Z"
-  },
-  {
-    "id": "3a1a1ecfca54b031",
-    "title": "طارق مجدي حكما لمباراة الأهلي ومنتخب السويس بتروجت في كأس مصر",
-    "summary": "تابع تفاصيل هذا الخبر وتغطية أبرز الكواليس مباشرة من موقع يلاكورة.",
-    "imageUrl": "",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPNzlGaW5meW1CZW5pUWstb3AtUTEzbGxyZHF3cXJUZ0cyRlNZeHROdnVaR3ZXLTJzNkNSeE1mbHpGZVFmVEsycUlhMW13RUFCLXVtTE4yaTJ3QVR2Q2Q0R3A5RERwOW9PMS14S2hIT0w0d3BuazV3OEdUY3dRdHF4NEllVVJJbHBUM2lfWWlmWEV0OUJkOWVvcktCS3EzYmpoS0VQMWJZY1g4cWViUmo4LXhiNVZpa1ZUUFlDeEJLaEpiREV3X1dqeEtpcXlCdTdhNHMwM1pmV1FxSktocExaWGdta3ZRN0RYU3RvbWlVVUFyeEhCajc0T1JaaldnVG9rRi1JYjJKUTlURV9RbkZPa1Q5YmI3SG1DRlpVbktLMi1ONVBCSGZWZVZzWDZTekdxZlBRUUFkZjFvaXo3S01HSkNINkx0bm5YT2RoZURfTkdSc1dWNV90TjBQY2VKSzExWXU0ZTdYa2xxOTNWVXBoamp5c1ZZWnpRa2tTVms3R181Qldya003d3Q3VXcxVEx6YlhaS21IY3h2WkNyZ1U2OWRmZGVVdEFXWlp0NWdWVHVSTXg3akJZaFpkbzNJaU54dHEtaWVkY0FPVUJ0OUJKTE8wc3JPbUZKNkF0dWN6NHpFcTlVbGE2VXBJTTJIV0htcDIxbGw2YW5xM0JsWUE4djU3dDBHaFR20gGOBEFVX3lxTE1aSFVGTkY1Q05fTmQ4Y1NJbGhRR2c5NEphMXNfZHp4QnN0UGU5NWtaYkxFUGNCY3lIQ0JaekFLRWpJNGpSQi1XZ3VuamlVYU96Uk95ZnpTa2FsS2lFb09HNnM0UTFtd0t6M1NCRkpJQ3Y3SFVpOGhtUWxSMTh4a1VzVHVzUU9GN2c4eEdGNG93STdacFp6aTE3ZndRR0JtQ1VUNUpobXNBTVNNa3VqWUhCSnRpQUx0T3JoUTZEQ3hHWWd1bHFZUXFEWElJMU0zck1XSjlJODJudlJTSF9FU0NNNl96c1VwdDBDZm9PZjk2QXVoajJfdXFkUWRaZzJfa1VrLTVFZTVkVFRydWFUVl9IU0lQRU5jQk13QmUzTzdzUl9rR0hrR0NOMmtCd0J3aWxVNXVnZDdLcGlRUHZ4WDcyeWJOaEM1dm9IVnloXy03MFVJMG9lcExvdUZ6ZG1KSFltRmt6RnpJTnEzdGcyeG9DX2hDbGtZU2RJSEFvcjI3RXlDalViOHQzZ0JLS3BfSmg1WTJJOUM2YkN4UVRtRWg0amdSRHE4WVBIOXdCNXUyNjMwaWg5b3dXdXBuMS1nVU9mYU9RYnVfcWd5YktEU0p6UV93UnRQa3ZfbkE4SVltNXhuRmlEby1fTFBVWkRLZWR5VWZrVnJOMzY4WkhlRnZoQVVUT2dEcnF1UWg4UWc",
-    "sourceName": "يلاكورة",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-31T19:22:00.000Z"
-  },
-  {
-    "id": "21c216431b234478",
-    "title": "تونس والمغرب تواجهان عجزا متزايدا في الكهرباء.. فما السبب؟",
-    "summary": "قال خبير مغربي إن توسع البلاد في الإنتاج الصناعي والاستعداد لكأس العالم 2030 زادا إنتاج الكهرباء في البلاد، فيما قال خبير تونسي إن البلاد تواجه مشكلة بسبب اعتمادها المتزايد على الكهرباء الجزائرية.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%aa%d9%88%d9%86%d8%b3-%d9%88%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d9%86-%d8%b9%d8%ac%d8%b2%d8%a7-%d9%85%d8%aa%d8%b2%d8%a7%d9%8a%d8%af%d8%a7-%d9%81%d9%8a?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "كرة قدم",
-    "publishedAt": "2026-12-31T19:10:19.000Z"
   },
   {
     "id": "a5140fb0a5f7a92a",
@@ -408,16 +418,6 @@
     "sourceName": "العربية رياضة",
     "category": "دوري سعودي",
     "publishedAt": "2026-12-31T19:04:00.000Z"
-  },
-  {
-    "id": "92f80f8615a044c6",
-    "title": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟",
-    "summary": "يحظر الاتحاد الأوروبي استيراد الغاز الروسي المسال بموجب العقود طويلة الأجل بدءا من 2027، دون إلغائها تلقائيا، ما يهدد الشركات الأوروبية بنزاعات تحكيم ومطالبات مالية بمليارات اليورو.",
-    "imageUrl": "",
-    "articleUrl": "https://www.aljazeera.net/ebusiness/2027/1/1/%d9%85%d9%86-%d9%8a%d8%af%d9%81%d8%b9-%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%b7%d9%84%d8%a7%d9%82-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%84%d8%ba%d8%a7%d8%b2?traffic_source=rss",
-    "sourceName": "الجزيرة رياضة",
-    "category": "دوري سعودي",
-    "publishedAt": "2026-12-31T19:02:45.000Z"
   },
   {
     "id": "be4c302da1674bd6",
