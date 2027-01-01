@@ -1,18 +1,5 @@
 [
   {
-    "id": "espn-ksa.1-401900838",
-    "league": "دوري روشن السعودي",
-    "homeTeam": "Neom SC",
-    "awayTeam": "Al Ahli",
-    "homeScore": 1,
-    "awayScore": 2,
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-    "status": "live",
-    "kickoffTime": "2027-01-01T14:00:00.000Z",
-    "date": "2027-01-01"
-  },
-  {
     "id": "espn-ksa.1-401900840",
     "league": "دوري روشن السعودي",
     "homeTeam": "Al Nassr",
@@ -234,11 +221,24 @@
     "date": "2027-01-08"
   },
   {
+    "id": "espn-ksa.1-401900838",
+    "league": "دوري روشن السعودي",
+    "homeTeam": "Neom SC",
+    "awayTeam": "Al Ahli",
+    "homeScore": 2,
+    "awayScore": 2,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+    "status": "finished",
+    "kickoffTime": "2027-01-01T14:00:00.000Z",
+    "date": "2027-01-01"
+  },
+  {
     "id": "tsdb-2493868",
     "league": "Israeli Liga Leumit",
     "homeTeam": "Maccabi Akhi Nazareth",
     "awayTeam": "Maccabi Kabilio Jaffa",
-    "homeScore": 0,
+    "homeScore": 1,
     "awayScore": 1,
     "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
     "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
@@ -264,8 +264,8 @@
     "league": "Israeli Liga Leumit",
     "homeTeam": "Bnei Yehuda",
     "awayTeam": "Hapoel Akko",
-    "homeScore": 2,
-    "awayScore": 1,
+    "homeScore": 3,
+    "awayScore": 2,
     "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/axtvuc1579019984.png",
     "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ad7pk61781825935.png",
     "status": "finished",
